@@ -1,0 +1,7 @@
+{
+  "targets": ["bufIn", "swap", "bufOut"],
+  "passes": [
+    {"name": "frog_mask", "intarget": "bufIn", "outtarget": "swap"},
+    {"name": "hachimi_outline", "intarget": "swap", "outtarget": "bufOut"}
+  ]
+}

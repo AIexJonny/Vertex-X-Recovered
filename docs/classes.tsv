@@ -1,0 +1,773 @@
+﻿original_class	recovered_class	basis	status	source	说明
+a/020B	dev/asahikawa/recovered/module/PacketMineModule$BreakCheck	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/PacketMineModule.java	修复编译、兼容性调整或安全编辑
+a/0302u	dev/asahikawa/recovered/message/SystemMsgS2CPacket	constructor SystemMsgS2CPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/03TiI4w0U	dev/asahikawa/recovered/other/Type001	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type001.java	
+a/03epw44	dev/asahikawa/recovered/hud/TextRadarHud	constructor TextRadarHud	edited	src/main/java/dev/asahikawa/recovered/hud/TextRadarHud.java	修复编译、兼容性调整或安全编辑
+a/03jlGG	dev/asahikawa/recovered/other/Type002	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type002.java	
+a/06B8RH4	dev/asahikawa/recovered/Stopwatch	inferred	included	src/main/java/dev/asahikawa/recovered/Stopwatch.java	
+a/088cJ	dev/asahikawa/recovered/module/LongJumpPlusModule	constructor LongJump+	included	src/main/java/dev/asahikawa/recovered/module/LongJumpPlusModule.java	
+a/09wNw2Y	dev/asahikawa/recovered/other/Type003	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type003.java	
+a/0BJ8	dev/asahikawa/recovered/Easing$1	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/0Lru4	dev/asahikawa/recovered/ClientModule$Category$3	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/0NZzHz	dev/asahikawa/recovered/module/AntiCrawlModule	constructor AntiCrawl	edited	src/main/java/dev/asahikawa/recovered/module/AntiCrawlModule.java	修复编译、兼容性调整或安全编辑
+a/0R7x47	dev/asahikawa/recovered/ClientModule$Category$4	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/0RiWo	dev/asahikawa/recovered/module/AuraModule	constructor Aura	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/0V3ER	dev/asahikawa/recovered/other/DisconnectEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/DisconnectEvent.java	
+a/0XU9	dev/asahikawa/recovered/other/Type004	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type004.java	
+a/0Xa9	dev/asahikawa/recovered/module/AutoNavigateModule$Coord	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoNavigateModule.java	
+a/0fv86	dev/asahikawa/recovered/module/CevBreakerModule	constructor CevBreaker	included	src/main/java/dev/asahikawa/recovered/module/CevBreakerModule.java	
+a/0ig358H5	dev/asahikawa/recovered/module/AirPlaceModule	constructor AirPlace	included	src/main/java/dev/asahikawa/recovered/module/AirPlaceModule.java	
+a/0oGk	dev/asahikawa/recovered/module/PearlPredictModule	constructor PearlPredict	included	src/main/java/dev/asahikawa/recovered/module/PearlPredictModule.java	
+a/0oRke	dev/asahikawa/recovered/EnumSetting	inferred	included	src/main/java/dev/asahikawa/recovered/EnumSetting.java	
+a/0rVKf30T	dev/asahikawa/recovered/module/SyncBlockSpeedModule	constructor SyncBlockSpeed	included	src/main/java/dev/asahikawa/recovered/module/SyncBlockSpeedModule.java	
+a/0y4lw3q	dev/asahikawa/recovered/EventHandler	inferred	included	src/main/java/dev/asahikawa/recovered/EventHandler.java	
+a/1035RYzg	dev/asahikawa/recovered/ConfigManager	Frog.CONFIG	included	src/main/java/dev/asahikawa/recovered/ConfigManager.java	
+a/10Ab9419	dev/asahikawa/recovered/FpsManager	Frog.FPS	included	src/main/java/dev/asahikawa/recovered/FpsManager.java	
+a/10Gg	dev/asahikawa/recovered/module/ColorsModule	constructor Colors	included	src/main/java/dev/asahikawa/recovered/module/ColorsModule.java	
+a/11zq72	dev/asahikawa/recovered/SessionStorage	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/12NkCILE	dev/asahikawa/recovered/PacketEvent$Sent	InnerClasses	included	src/main/java/dev/asahikawa/recovered/PacketEvent.java	
+a/12VRV	dev/asahikawa/recovered/module/TwoDESPModule$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/module/TwoDESPModule.java	修复编译、兼容性调整或安全编辑
+a/1327	dev/asahikawa/recovered/module/ZoomModule$ZoomAnim	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ZoomModule.java	
+a/14jV635L	dev/asahikawa/recovered/command/PrefixCommand	constructor prefix	included	src/main/java/dev/asahikawa/recovered/command/PrefixCommand.java	
+a/14m00vCdd	dev/asahikawa/recovered/module/CriticalsModule$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/module/CriticalsModule.java	修复编译、兼容性调整或安全编辑
+a/14tYunZv6	dev/asahikawa/recovered/module/AutoWalkModule	constructor AutoWalk	included	src/main/java/dev/asahikawa/recovered/module/AutoWalkModule.java	
+a/16Ta0yQH	dev/asahikawa/recovered/hud/ChatBlur	constructor ChatBlur	included	src/main/java/dev/asahikawa/recovered/hud/ChatBlur.java	
+a/16d0W5	dev/asahikawa/recovered/Easing$2	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/17Sy5	dev/asahikawa/recovered/module/AntiSlowFallingModule$SpringBackState	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AntiSlowFallingModule.java	
+a/17y6q	dev/asahikawa/recovered/module/AntiRegearPlusModule	constructor AntiRegear+	included	src/main/java/dev/asahikawa/recovered/module/AntiRegearPlusModule.java	
+a/1CH4yQRPq	dev/asahikawa/recovered/module/AutoArmorModule$EnchantPriority	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoArmorModule.java	修复编译、兼容性调整或安全编辑
+a/1I7q4	dev/asahikawa/recovered/other/ParticleRenderer$Particle	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/ParticleRenderer.java	修复编译、兼容性调整或安全编辑
+a/1NBq	dev/asahikawa/recovered/module/AutoCrystalModule$PlaceResult	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/1NsB70mp	dev/asahikawa/recovered/other/Event005	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event005.java	
+a/1O846c	dev/asahikawa/recovered/other/Enum006	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Enum006.java	
+a/1QR6TQ6FC	dev/asahikawa/recovered/module/PacketMineModule	constructor PacketMine	edited	src/main/java/dev/asahikawa/recovered/module/PacketMineModule.java	修复编译、兼容性调整或安全编辑
+a/1aN7Ku	dev/asahikawa/recovered/hud/EntityList	constructor EntityList	edited	src/main/java/dev/asahikawa/recovered/hud/EntityList.java	修复编译、兼容性调整或安全编辑
+a/1dHLg	dev/asahikawa/recovered/module/AutoRegearPlusModule$AutoOpenTick	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoRegearPlusModule.java	修复编译、兼容性调整或安全编辑
+a/1gc6	dev/asahikawa/recovered/message/SyncUsersS2CPacket	constructor SyncUsersS2CPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/1i746Y	dev/asahikawa/recovered/RegistrationChecks	inferred	fail-closed	src/main/java/dev/asahikawa/recovered/RegistrationChecks.java	仅有拒绝调用的声明，未恢复认证实现
+a/1juplZ	dev/asahikawa/recovered/module/OneclickDiscardModule	constructor OneclickDiscard	included	src/main/java/dev/asahikawa/recovered/module/OneclickDiscardModule.java	
+a/1u0V37533	dev/asahikawa/recovered/module/FastFallModule$Mode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/FastFallModule.java	修复编译、兼容性调整或安全编辑
+a/1uRWlW1	dev/asahikawa/recovered/module/BurrowModule$LagBackMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/BurrowModule.java	修复编译、兼容性调整或安全编辑
+a/1xFiKzr	dev/asahikawa/recovered/other/AttackBlockEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/AttackBlockEvent.java	
+a/21zt	dev/asahikawa/recovered/module/ColorsModule$ColorMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ColorsModule.java	
+a/225e2l3	dev/asahikawa/recovered/other/Type007	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type007.java	
+a/22d4t	dev/asahikawa/recovered/module/AntiCheatModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AntiCheatModule.java	
+a/248cAv58t	dev/asahikawa/recovered/module/BlockerModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/BlockerModule.java	
+a/249P	dev/asahikawa/recovered/ModuleText1	inferred	included	src/main/java/dev/asahikawa/recovered/ModuleText1.java	
+a/25Z8k	dev/asahikawa/recovered/module/ClickGuiModule$SnowShape	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/26f1vH4U	dev/asahikawa/recovered/other/AttackEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/AttackEvent.java	
+a/280l49	dev/asahikawa/recovered/LocalStorage$Crypt32	InnerClasses	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/28DoA4	dev/asahikawa/recovered/module/StepModule	constructor Step	included	src/main/java/dev/asahikawa/recovered/module/StepModule.java	
+a/2AXQ9Zkk	dev/asahikawa/recovered/message/ChatS2CPacket	constructor ChatS2CPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/2Cqy1	dev/asahikawa/recovered/module/AutoEZModule$Type	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoEZModule.java	
+a/2E0wY	dev/asahikawa/recovered/hud/Coords	constructor Coords	included	src/main/java/dev/asahikawa/recovered/hud/Coords.java	
+a/2NXSvz0vH	dev/asahikawa/recovered/other/Type008	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type008.java	
+a/2ilS3q	dev/asahikawa/recovered/module/PacketFlyModule$TimeVec	InnerClasses	omitted		额外排除的封包或高风险功能
+a/2mn8s4Y	dev/asahikawa/recovered/ModuleText2	inferred	included	src/main/java/dev/asahikawa/recovered/ModuleText2.java	
+a/2wiQ	dev/asahikawa/recovered/ClientEvent	inferred	included	src/main/java/dev/asahikawa/recovered/ClientEvent.java	
+a/30QfIr49D	dev/asahikawa/recovered/message/RegisterC2SPacket	constructor RegisterC2SPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/30h76O	dev/asahikawa/recovered/other/FontManager	inferred	included	src/main/java/dev/asahikawa/recovered/other/FontManager.java	
+a/30pfpyeo	dev/asahikawa/recovered/module/AutoPearlModule	constructor AutoPearl	included	src/main/java/dev/asahikawa/recovered/module/AutoPearlModule.java	
+a/31e0Z5b7P	dev/asahikawa/recovered/other/FontManager$1	anonymous	included	src/main/java/dev/asahikawa/recovered/other/FontManager.java	
+a/34U909	dev/asahikawa/recovered/module/AntiEffectsModule	constructor AntiEffects	included	src/main/java/dev/asahikawa/recovered/module/AntiEffectsModule.java	
+a/35JkrN	dev/asahikawa/recovered/module/SkyboxModule	constructor Skybox	included	src/main/java/dev/asahikawa/recovered/module/SkyboxModule.java	
+a/37Qtf	dev/asahikawa/recovered/module/SpammerModule	constructor Spammer	omitted		额外排除的封包或高风险功能
+a/38J9zCw1y	dev/asahikawa/recovered/ColorSetting	inferred	included	src/main/java/dev/asahikawa/recovered/ColorSetting.java	
+a/38ci	dev/asahikawa/recovered/module/AutoArmorModule$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/module/AutoArmorModule.java	修复编译、兼容性调整或安全编辑
+a/39bR	dev/asahikawa/recovered/module/PlaceRenderModule	constructor PlaceRender	included	src/main/java/dev/asahikawa/recovered/module/PlaceRenderModule.java	
+a/3Ao2	dev/asahikawa/recovered/module/TextRadarModule	constructor TextRadar	edited	src/main/java/dev/asahikawa/recovered/module/TextRadarModule.java	修复编译、兼容性调整或安全编辑
+a/3Do9o	dev/asahikawa/recovered/hud/ModuleList	constructor ModuleList	included	src/main/java/dev/asahikawa/recovered/hud/ModuleList.java	
+a/3GGP	dev/asahikawa/recovered/module/ViewModelModule	constructor ViewModel	edited	src/main/java/dev/asahikawa/recovered/module/ViewModelModule.java	仅保留手持渲染
+a/3GON	dev/asahikawa/recovered/module/ElytraFlyPlusModule$FireworkBindHandler	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyPlusModule.java	
+a/3HTgD	dev/asahikawa/recovered/other/Type046$1	anonymous	included	src/main/java/dev/asahikawa/recovered/other/Type046.java	
+a/3JHXO84pl	dev/asahikawa/recovered/Easing$3	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/3N3F045F	dev/asahikawa/recovered/other/Type060$Result	InnerClasses	included	src/main/java/dev/asahikawa/recovered/other/Type060.java	
+a/3ZlA	dev/asahikawa/recovered/module/AutoArmorModule$InventorySwapMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoArmorModule.java	修复编译、兼容性调整或安全编辑
+a/3fH8l	dev/asahikawa/recovered/module/TPLowerBedrockModule	constructor TPLowerBedrock	included	src/main/java/dev/asahikawa/recovered/module/TPLowerBedrockModule.java	
+a/3i0k50Lm0	dev/asahikawa/recovered/module/AntiPhaseModule	constructor AntiPhase	included	src/main/java/dev/asahikawa/recovered/module/AntiPhaseModule.java	
+a/3nk2Hm9	dev/asahikawa/recovered/PlayerManager$EntityAttribute	InnerClasses	included	src/main/java/dev/asahikawa/recovered/PlayerManager.java	
+a/40nQ5u	dev/asahikawa/recovered/ThreadManager	Frog.THREAD	included	src/main/java/dev/asahikawa/recovered/ThreadManager.java	
+a/445WNUyv	dev/asahikawa/recovered/Easing$4	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/48o7F	dev/asahikawa/recovered/command/ToggleCommand	constructor toggle	edited	src/main/java/dev/asahikawa/recovered/command/ToggleCommand.java	修复编译、兼容性调整或安全编辑
+a/49U7r	dev/asahikawa/recovered/command/TCommand	constructor t	edited	src/main/java/dev/asahikawa/recovered/command/TCommand.java	修复编译、兼容性调整或安全编辑
+a/4AW657Zra	dev/asahikawa/recovered/module/PacketFlyModule$Type$6	anonymous	omitted		额外排除的封包或高风险功能
+a/4Dq0	dev/asahikawa/recovered/Easing$5	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/4FY9Jw4	dev/asahikawa/recovered/other/Type009	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type009.java	修复编译、兼容性调整或安全编辑
+a/4HP42ma	dev/asahikawa/recovered/module/ClickGuiModule$ExpandIcon	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/4Oq0W6q7	dev/asahikawa/recovered/module/AutoWalkModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoWalkModule.java	
+a/4WNA	dev/asahikawa/recovered/module/AutoPotModule	constructor AutoPot	included	src/main/java/dev/asahikawa/recovered/module/AutoPotModule.java	
+a/4c4Q045R	dev/asahikawa/recovered/module/AutoMendModule	constructor AutoMend	included	src/main/java/dev/asahikawa/recovered/module/AutoMendModule.java	
+a/4d40	dev/asahikawa/recovered/message/LoginC2SPacket	constructor LoginC2SPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/4nBILZ7hg	dev/asahikawa/recovered/Easing$6	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/4nNFZ43U	dev/asahikawa/recovered/other/Type010	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type010.java	
+a/4pX8	dev/asahikawa/recovered/module/PearlPredictModule$PearlSpot	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PearlPredictModule.java	
+a/4q2o1bX	dev/asahikawa/recovered/module/VelocityModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/VelocityModule.java	
+a/4se9vB	dev/asahikawa/recovered/other/Type066$1	anonymous	included	src/main/java/dev/asahikawa/recovered/other/Type066.java	
+a/4w45AWWAu	dev/asahikawa/recovered/PathingHelper	inferred	included	src/main/java/dev/asahikawa/recovered/PathingHelper.java	
+a/4ynD4M	dev/asahikawa/recovered/module/WindChargeMaceModule$RotateMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/WindChargeMaceModule.java	
+a/503uz0	dev/asahikawa/recovered/module/FlattenModule	constructor Flatten	included	src/main/java/dev/asahikawa/recovered/module/FlattenModule.java	
+a/50dA2aQ	dev/asahikawa/recovered/module/BreakerModule	constructor Breaker	edited	src/main/java/dev/asahikawa/recovered/module/BreakerModule.java	修复编译、兼容性调整或安全编辑
+a/51D86vwt	dev/asahikawa/recovered/other/ChunkOcclusionEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/ChunkOcclusionEvent.java	
+a/5282tB	dev/asahikawa/recovered/hud/Watermark	constructor Watermark	included	src/main/java/dev/asahikawa/recovered/hud/Watermark.java	
+a/52SG	dev/asahikawa/recovered/command/WatermarkCommand	constructor watermark	included	src/main/java/dev/asahikawa/recovered/command/WatermarkCommand.java	
+a/52mS3FC2C	dev/asahikawa/recovered/other/Type011	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/55AgTy0cU	dev/asahikawa/recovered/message/ChatC2SPacket	constructor ChatC2SPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/564qI	dev/asahikawa/recovered/module/LogoutSpotsModule	constructor LogoutSpots	edited	src/main/java/dev/asahikawa/recovered/module/LogoutSpotsModule.java	修复编译、兼容性调整或安全编辑
+a/57O8q3J	dev/asahikawa/recovered/module/TargetESPModule	constructor TargetESP	edited	src/main/java/dev/asahikawa/recovered/module/TargetESPModule.java	修复编译、兼容性调整或安全编辑
+a/57xpk0	dev/asahikawa/recovered/module/MotionCameraModule	constructor MotionCamera	included	src/main/java/dev/asahikawa/recovered/module/MotionCameraModule.java	
+a/5IzjQ63uE	dev/asahikawa/recovered/ClientAccess	inferred	included	src/main/java/dev/asahikawa/recovered/ClientAccess.java	
+a/5Rs3	dev/asahikawa/recovered/other/Type012	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type012.java	修复编译、兼容性调整或安全编辑
+a/5WjAVDmx	dev/asahikawa/recovered/Setting	inferred	included	src/main/java/dev/asahikawa/recovered/Setting.java	
+a/5X1Aj8W	dev/asahikawa/recovered/other/Vector3	inferred	included	src/main/java/dev/asahikawa/recovered/other/Vector3.java	
+a/5XI7Bd61U	dev/asahikawa/recovered/module/AutoCrystalModule$PlaceFilter	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/5YS9m9Vh	dev/asahikawa/recovered/module/ReplenishModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ReplenishModule.java	
+a/5dk3Wuy	dev/asahikawa/recovered/module/PacketFlyModule$Mode	InnerClasses	omitted		额外排除的封包或高风险功能
+a/5ds4	dev/asahikawa/recovered/LocalStorage	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/5f6Q75O	dev/asahikawa/recovered/other/Glyph	inferred	included	src/main/java/dev/asahikawa/recovered/other/Glyph.java	
+a/5mGT4l7MD	dev/asahikawa/recovered/module/ElytraFlyModule$FireWorkTweak	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyModule.java	
+a/5u2W7	dev/asahikawa/recovered/module/BlockStrafeModule	constructor BlockStrafe	included	src/main/java/dev/asahikawa/recovered/module/BlockStrafeModule.java	
+a/5vagDdfy6	dev/asahikawa/recovered/other/PlaySoundEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/PlaySoundEvent.java	
+a/6064v	dev/asahikawa/recovered/module/WindChargeMaceModule	constructor WindChargeMace	included	src/main/java/dev/asahikawa/recovered/module/WindChargeMaceModule.java	
+a/60F9	dev/asahikawa/recovered/module/DonkeyTageModule	constructor DonkeyTage	included	src/main/java/dev/asahikawa/recovered/module/DonkeyTageModule.java	
+a/62L4MH4g	dev/asahikawa/recovered/other/MovementTickEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/MovementTickEvent.java	
+a/6327v	dev/asahikawa/recovered/other/Type050$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/other/Type050.java	修复编译、兼容性调整或安全编辑
+a/655R52N35	dev/asahikawa/recovered/module/PacketFlyModule$Type$7	anonymous	omitted		额外排除的封包或高风险功能
+a/65VY	dev/asahikawa/recovered/module/InteractTweaksModule	constructor InteractTweaks	included	src/main/java/dev/asahikawa/recovered/module/InteractTweaksModule.java	
+a/65y1Tx	dev/asahikawa/recovered/module/FakePlayerModule$FakePlayerEntity	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FakePlayerModule.java	
+a/6797QEdn	dev/asahikawa/recovered/module/ChorusControlModule	constructor ChorusControl	included	src/main/java/dev/asahikawa/recovered/module/ChorusControlModule.java	
+a/6BGAjiqC	dev/asahikawa/recovered/EventBusApi	inferred	included	src/main/java/dev/asahikawa/recovered/EventBusApi.java	
+a/6G09	dev/asahikawa/recovered/other/Type013	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type013.java	
+a/6N5Hlwx1h	dev/asahikawa/recovered/command/PeekCommand	constructor peek	included	src/main/java/dev/asahikawa/recovered/command/PeekCommand.java	
+a/6OE96pA	dev/asahikawa/recovered/module/AspectRatioModule	constructor AspectRatio	included	src/main/java/dev/asahikawa/recovered/module/AspectRatioModule.java	
+a/6U94b766F	dev/asahikawa/recovered/other/Type014	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type014.java	
+a/6ViUjeLX	dev/asahikawa/recovered/other/Type015	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type015.java	
+a/6eIc4	dev/asahikawa/recovered/other/InteractBlockEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/InteractBlockEvent.java	
+a/6owkHv9D	dev/asahikawa/recovered/MessageCodec	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/6sc3y	dev/asahikawa/recovered/module/FontsModule$Style	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FontsModule.java	
+a/6tBv2	dev/asahikawa/recovered/other/HudRenderEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/HudRenderEvent.java	
+a/6tTFkBk	dev/asahikawa/recovered/EventListener	inferred	included	src/main/java/dev/asahikawa/recovered/EventListener.java	
+a/70V0xPo6	dev/asahikawa/recovered/other/Type016	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/73f1q	dev/asahikawa/recovered/module/VelocityModule	constructor Velocity	included	src/main/java/dev/asahikawa/recovered/module/VelocityModule.java	
+a/76oKA5Lj	dev/asahikawa/recovered/ThreadManager$ClientService	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ThreadManager.java	
+a/788PC17pf	dev/asahikawa/recovered/module/AntiCobwebModule	constructor AntiCobweb	included	src/main/java/dev/asahikawa/recovered/module/AntiCobwebModule.java	
+a/794NP34	dev/asahikawa/recovered/Easing$7	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/7DRifl	dev/asahikawa/recovered/Easing$8	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/7H713GCD4	dev/asahikawa/recovered/module/ClickGuiModule$ColorMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/7Jg26A9	dev/asahikawa/recovered/module/FriendModule	constructor Friend	included	src/main/java/dev/asahikawa/recovered/module/FriendModule.java	
+a/7Mxa7uM	dev/asahikawa/recovered/module/AutoPushModule$Push	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoPushModule.java	
+a/7Zgtg21Dc	dev/asahikawa/recovered/module/IQBoostModule	constructor IQBoost	included	src/main/java/dev/asahikawa/recovered/module/IQBoostModule.java	
+a/7c7e14	dev/asahikawa/recovered/module/FreeLookModule	constructor FreeLook	included	src/main/java/dev/asahikawa/recovered/module/FreeLookModule.java	
+a/7oetO	dev/asahikawa/recovered/other/Type017	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type017.java	
+a/7yV1RPe	dev/asahikawa/recovered/command/TradeCommand	constructor trade	edited	src/main/java/dev/asahikawa/recovered/command/TradeCommand.java	修复编译、兼容性调整或安全编辑
+a/7yzbnK7Kd	dev/asahikawa/recovered/ModuleText3	inferred	included	src/main/java/dev/asahikawa/recovered/ModuleText3.java	
+a/800xG38	dev/asahikawa/recovered/other/Type018	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type018.java	
+a/849q9k	dev/asahikawa/recovered/module/ClientSettingModule$BannerStyle	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClientSettingModule.java	
+a/84upyfJ16	dev/asahikawa/recovered/module/ExtraTabModule	constructor ExtraTab	included	src/main/java/dev/asahikawa/recovered/module/ExtraTabModule.java	
+a/86HuylJ	dev/asahikawa/recovered/module/CriticalsModule	constructor Criticals	edited	src/main/java/dev/asahikawa/recovered/module/CriticalsModule.java	修复编译、兼容性调整或安全编辑
+a/8Ab2C141n	dev/asahikawa/recovered/other/RotationEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/RotationEvent.java	
+a/8Ct5xG	dev/asahikawa/recovered/Easing$9	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/8Hy1Q1T2	dev/asahikawa/recovered/module/MaceGodPlusModule	constructor MaceGodPlus	omitted		额外排除的封包或高风险功能
+a/8JzH	dev/asahikawa/recovered/module/NoResourcePackModule	constructor NoResourcePack	included	src/main/java/dev/asahikawa/recovered/module/NoResourcePackModule.java	
+a/8K5w0kD1E	dev/asahikawa/recovered/other/MoveEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/MoveEvent.java	
+a/8MUt0fG	dev/asahikawa/recovered/module/PacketFlyModule$Type	InnerClasses	omitted		额外排除的封包或高风险功能
+a/8Q88	dev/asahikawa/recovered/module/HoleESPModule	constructor HoleESP	included	src/main/java/dev/asahikawa/recovered/module/HoleESPModule.java	
+a/8T90R8xp	dev/asahikawa/recovered/module/SurroundModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SurroundModule.java	
+a/8VU1	dev/asahikawa/recovered/module/PacketMineModule$Animation	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/PacketMineModule.java	修复编译、兼容性调整或安全编辑
+a/8X78u	dev/asahikawa/recovered/module/AutoCrystalModule$Restriction	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/8ZCmbTSe	dev/asahikawa/recovered/command/EsuCommand	constructor esu	excluded		外部个人数据查询
+a/8a0a	dev/asahikawa/recovered/GameSocket	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/8ag7mn	dev/asahikawa/recovered/AutoEzSetting	inferred	included	src/main/java/dev/asahikawa/recovered/AutoEzSetting.java	
+a/8mkTM	dev/asahikawa/recovered/module/KillEffectModule$Blast	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/KillEffectModule.java	
+a/8ouMFAS1	dev/asahikawa/recovered/module/AutoNavigateModule$Dimension	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoNavigateModule.java	
+a/8p0h	dev/asahikawa/recovered/module/OffhandModule	constructor Offhand	included	src/main/java/dev/asahikawa/recovered/module/OffhandModule.java	
+a/8qHoCUQ	dev/asahikawa/recovered/other/InteractItemEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/InteractItemEvent.java	
+a/8ubSpkw	dev/asahikawa/recovered/module/AutoNavigateModule$ElytraInfo	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoNavigateModule.java	
+a/8x72SM8	dev/asahikawa/recovered/module/ClickGuiModule$BlurType	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/8xJr6	dev/asahikawa/recovered/module/LiquidGlassModule$BlurType	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/LiquidGlassModule.java	
+a/8z6YAAJ3A	dev/asahikawa/recovered/command/LoadCommand	constructor load	included	src/main/java/dev/asahikawa/recovered/command/LoadCommand.java	
+a/8zWEpGJ53	dev/asahikawa/recovered/module/ZoomModule	constructor Zoom	included	src/main/java/dev/asahikawa/recovered/module/ZoomModule.java	
+a/903nkd	dev/asahikawa/recovered/other/Type021$Seed	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type021.java	修复编译、兼容性调整或安全编辑
+a/9110	dev/asahikawa/recovered/module/SpeedModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SpeedModule.java	
+a/91fgD50w	dev/asahikawa/recovered/ClientModule$Category$5	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/93GO645m5	dev/asahikawa/recovered/module/AntiCrawlModule$While	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AntiCrawlModule.java	修复编译、兼容性调整或安全编辑
+a/942kbbBX	dev/asahikawa/recovered/module/NoGlintModule$1	anonymous	included	src/main/java/dev/asahikawa/recovered/module/NoGlintModule.java	
+a/94Iqy	dev/asahikawa/recovered/module/ServerLaggerModule$Mode	InnerClasses	excluded		干扰服务器
+a/95Uw45	dev/asahikawa/recovered/AuthChecks	inferred	fail-closed	src/main/java/dev/asahikawa/recovered/AuthChecks.java	仅有拒绝调用的声明，未恢复认证实现
+a/96w3VbgQy	dev/asahikawa/recovered/module/MaceAuraModule	constructor MaceAura	edited	src/main/java/dev/asahikawa/recovered/module/MaceAuraModule.java	修复编译、兼容性调整或安全编辑
+a/9Bzkx2j	dev/asahikawa/recovered/module/PhaseModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PhaseModule.java	
+a/9C8F	dev/asahikawa/recovered/other/Type026$Claims	InnerClasses	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/9D97ukE7	dev/asahikawa/recovered/other/Type019	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type019.java	
+a/9FrZ5	dev/asahikawa/recovered/other/Type020	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type020.java	
+a/9PXI35	dev/asahikawa/recovered/LambdaListener	inferred	included	src/main/java/dev/asahikawa/recovered/LambdaListener.java	
+a/9RG4	dev/asahikawa/recovered/module/CameraClipModule	constructor CameraClip	included	src/main/java/dev/asahikawa/recovered/module/CameraClipModule.java	
+a/9TC462j	dev/asahikawa/recovered/other/Type021	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type021.java	修复编译、兼容性调整或安全编辑
+a/9fy6x	dev/asahikawa/recovered/module/AutoWebModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoWebModule.java	
+a/9j2zdD8	dev/asahikawa/recovered/command/CleanerCommand	constructor cleaner	edited	src/main/java/dev/asahikawa/recovered/command/CleanerCommand.java	修复编译、兼容性调整或安全编辑
+a/9l173s6N0	dev/asahikawa/recovered/module/VClipModule	constructor VClip	included	src/main/java/dev/asahikawa/recovered/module/VClipModule.java	
+a/9l2P	dev/asahikawa/recovered/module/TrajectoriesModule	constructor Trajectories	included	src/main/java/dev/asahikawa/recovered/module/TrajectoriesModule.java	
+a/9nz8sDef	dev/asahikawa/recovered/other/Event022	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event022.java	
+a/9pP6X0o58	dev/asahikawa/recovered/command/ReloadCommand	constructor reload	included	src/main/java/dev/asahikawa/recovered/command/ReloadCommand.java	
+a/9sB82oB	dev/asahikawa/recovered/command/FakeplayerCommand	constructor fakeplayer	edited	src/main/java/dev/asahikawa/recovered/command/FakeplayerCommand.java	修复编译、兼容性调整或安全编辑
+a/9t6s	dev/asahikawa/recovered/module/ClipModule	constructor Clip	included	src/main/java/dev/asahikawa/recovered/module/ClipModule.java	
+a/9y217A	dev/asahikawa/recovered/ClientModule$Category$6	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/A9kV25fl	dev/asahikawa/recovered/other/Type023	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type023.java	
+a/AHO40a	dev/asahikawa/recovered/command/SaveCommand	constructor save	included	src/main/java/dev/asahikawa/recovered/command/SaveCommand.java	
+a/AY2nUNb	dev/asahikawa/recovered/other/ColorUtil	inferred	included	src/main/java/dev/asahikawa/recovered/other/ColorUtil.java	
+a/AboT5	dev/asahikawa/recovered/AuroraFrames	inferred	edited	src/main/java/dev/asahikawa/recovered/AuroraFrames.java	修复编译、兼容性调整或安全编辑
+a/Ah7R	dev/asahikawa/recovered/other/Type024	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type024.java	
+a/Aj72fe	dev/asahikawa/recovered/other/DrawUtil	inferred	included	src/main/java/dev/asahikawa/recovered/other/DrawUtil.java	
+a/AuL5cA	dev/asahikawa/recovered/module/NoFallModule	constructor NoFall	edited	src/main/java/dev/asahikawa/recovered/module/NoFallModule.java	修复编译、兼容性调整或安全编辑
+a/AyJjZq44	dev/asahikawa/recovered/module/AutoMacePlusModule	constructor AutoMace+	omitted		额外排除的封包或高风险功能
+a/B0yzrN2gP	dev/asahikawa/recovered/module/PlaceMaceModule	constructor PlaceMace	included	src/main/java/dev/asahikawa/recovered/module/PlaceMaceModule.java	
+a/B1rHq	dev/asahikawa/recovered/module/PacketFlyModule	constructor PacketFly	omitted		额外排除的封包或高风险功能
+a/B2j0V28m	dev/asahikawa/recovered/command/AimCommand	constructor aim	included	src/main/java/dev/asahikawa/recovered/command/AimCommand.java	
+a/B4M6Sw1b	dev/asahikawa/recovered/Cancellable	inferred	included	src/main/java/dev/asahikawa/recovered/Cancellable.java	
+a/B8vw	dev/asahikawa/recovered/hud/Armor	constructor Armor	included	src/main/java/dev/asahikawa/recovered/hud/Armor.java	
+a/BG40yDw7	dev/asahikawa/recovered/other/TravelEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/TravelEvent.java	
+a/BG88h2	dev/asahikawa/recovered/module/EntityControlModule	constructor EntityControl	included	src/main/java/dev/asahikawa/recovered/module/EntityControlModule.java	
+a/BKNqH	dev/asahikawa/recovered/other/Type048$CompareHub	InnerClasses	included	src/main/java/dev/asahikawa/recovered/other/Type048.java	
+a/Bas2lCs	dev/asahikawa/recovered/other/Type025	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type025.java	修复编译、兼容性调整或安全编辑
+a/Bb6X7Pt	dev/asahikawa/recovered/module/LongJumpPlusModule$State	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/LongJumpPlusModule.java	
+a/Bf6Bfh83q	dev/asahikawa/recovered/module/IMBlockerModule	constructor IMBlocker	edited	src/main/java/dev/asahikawa/recovered/module/IMBlockerModule.java	修复编译、兼容性调整或安全编辑
+a/C4aIvu0a	dev/asahikawa/recovered/AuthConfig	inferred	fail-closed	src/main/java/dev/asahikawa/recovered/AuthConfig.java	仅有拒绝调用的声明，未恢复认证实现
+a/CA7G	dev/asahikawa/recovered/hud/Inventory	constructor Inventory	included	src/main/java/dev/asahikawa/recovered/hud/Inventory.java	
+a/COE0q1N31	dev/asahikawa/recovered/module/FontsModule$Style$1	anonymous	included	src/main/java/dev/asahikawa/recovered/module/FontsModule.java	
+a/CPU2MmzS9	dev/asahikawa/recovered/other/BlockEntityRenderEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/BlockEntityRenderEvent.java	
+a/CTiW0c	dev/asahikawa/recovered/other/Type026	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/CX13in2v	dev/asahikawa/recovered/other/Type027	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/CgTuBp3	dev/asahikawa/recovered/module/KillEffectModule	constructor KillEffect	included	src/main/java/dev/asahikawa/recovered/module/KillEffectModule.java	
+a/ChjS1QfN	dev/asahikawa/recovered/module/BurrowModule$RotateMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/BurrowModule.java	修复编译、兼容性调整或安全编辑
+a/Chvm1L	dev/asahikawa/recovered/module/ClickGuiModule	constructor ClickGui	edited	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	上一版静态清理有改动
+a/Cideq	dev/asahikawa/recovered/other/FontRenderer$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/other/FontRenderer.java	修复编译、兼容性调整或安全编辑
+a/CpE9	dev/asahikawa/recovered/module/AutoCrystalModule$Weakness	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/CuwZB	dev/asahikawa/recovered/module/AutoLogModule	constructor AutoLog	included	src/main/java/dev/asahikawa/recovered/module/AutoLogModule.java	
+a/Cw4YHCK	dev/asahikawa/recovered/module/AutoPushModule$Pending	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoPushModule.java	
+a/CyILS7X	dev/asahikawa/recovered/other/SprintEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/SprintEvent.java	
+a/D4GwOTw4	dev/asahikawa/recovered/other/Type028	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type028.java	
+a/D8626	dev/asahikawa/recovered/module/LowInputLatencyModule	constructor LowInputLatency	edited	src/main/java/dev/asahikawa/recovered/module/LowInputLatencyModule.java	上一版静态清理有改动
+a/D8Ua8cCi	dev/asahikawa/recovered/ClientEvent$Stage	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ClientEvent.java	
+a/DPevXel9	dev/asahikawa/recovered/module/FollowerModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FollowerModule.java	
+a/DR7Ib2Fhx	dev/asahikawa/recovered/other/EntityLerpEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/EntityLerpEvent.java	
+a/DhDVp8	dev/asahikawa/recovered/module/AuraModule$Cooldown	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/DoY1H65v	dev/asahikawa/recovered/LocalStorage$Kernel32	InnerClasses	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Dzj5h	dev/asahikawa/recovered/ShaderManager$RenderTask	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ShaderManager.java	
+a/E05o92m0e	dev/asahikawa/recovered/other/Type029	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type029.java	
+a/E17iPH5Bg	dev/asahikawa/recovered/other/PlayerMoveEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/PlayerMoveEvent.java	
+a/E1p07N	dev/asahikawa/recovered/module/PopChamsModule$Person	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PopChamsModule.java	
+a/E5CYPyL9	dev/asahikawa/recovered/module/NoSoundModule	constructor NoSound	included	src/main/java/dev/asahikawa/recovered/module/NoSoundModule.java	
+a/E8AXobIh	dev/asahikawa/recovered/other/Type043$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/other/Type043.java	修复编译、兼容性调整或安全编辑
+a/E91c5	dev/asahikawa/recovered/module/ShulkerViewerModule$Shulker	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/ShulkerViewerModule.java	修复编译、兼容性调整或安全编辑
+a/EX28Iz	dev/asahikawa/recovered/SignInDialog$1	anonymous	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/EXdvbbX	dev/asahikawa/recovered/message/UserInfoS2CPacket	constructor UserInfoS2CPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/EiU4BVVyO	dev/asahikawa/recovered/module/AntiRegearModule	constructor AntiRegear	included	src/main/java/dev/asahikawa/recovered/module/AntiRegearModule.java	
+a/F3bC71HH	dev/asahikawa/recovered/StringSetting	inferred	included	src/main/java/dev/asahikawa/recovered/StringSetting.java	
+a/F4wmR56	dev/asahikawa/recovered/module/OffhandModule$SwapMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/OffhandModule.java	
+a/FB9346837	dev/asahikawa/recovered/other/FontManager$2	anonymous	included	src/main/java/dev/asahikawa/recovered/other/FontManager.java	
+a/FBS6	dev/asahikawa/recovered/other/Type030	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type030.java	
+a/FNLQdSCrm	dev/asahikawa/recovered/module/BlockerModule	constructor Blocker	included	src/main/java/dev/asahikawa/recovered/module/BlockerModule.java	
+a/FcHc61LJh	dev/asahikawa/recovered/command/RejoinCommand	constructor rejoin	included	src/main/java/dev/asahikawa/recovered/command/RejoinCommand.java	
+a/FeUP8	dev/asahikawa/recovered/message/UpdateIgnC2SPacket	constructor UpdateIgnC2SPacket	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Fh7Q	dev/asahikawa/recovered/module/AutoPushModule$Timing	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoPushModule.java	
+a/FjNLW	dev/asahikawa/recovered/module/FakeFPSModule$1	anonymous	included	src/main/java/dev/asahikawa/recovered/module/FakeFPSModule.java	
+a/FlLu	dev/asahikawa/recovered/module/AntiHungerModule	constructor AntiHunger	edited	src/main/java/dev/asahikawa/recovered/module/AntiHungerModule.java	修复编译、兼容性调整或安全编辑
+a/Fn4d1e	dev/asahikawa/recovered/other/Type031	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type031.java	
+a/G48MXM4	dev/asahikawa/recovered/other/Type032	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type032.java	修复编译、兼容性调整或安全编辑
+a/GDtky4f	dev/asahikawa/recovered/module/AntiPhaseModule$1	anonymous	included	src/main/java/dev/asahikawa/recovered/module/AntiPhaseModule.java	
+a/GGDUy606	dev/asahikawa/recovered/module/AutoReconnectModule$StaticListener	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoReconnectModule.java	
+a/GOEL8	dev/asahikawa/recovered/module/CriticalsModule$Mode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/CriticalsModule.java	修复编译、兼容性调整或安全编辑
+a/GQ2b6b2D	dev/asahikawa/recovered/module/AuraModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/Go5R	dev/asahikawa/recovered/other/Type042$ItemPlate	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type042.java	修复编译、兼容性调整或安全编辑
+a/H0lfeiv	dev/asahikawa/recovered/other/Type033	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type033.java	
+a/H900x	dev/asahikawa/recovered/Easing$10	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/HAGEtSV56	dev/asahikawa/recovered/module/AutoArmorModule$HotbarSwapMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoArmorModule.java	修复编译、兼容性调整或安全编辑
+a/HD6h05c2	dev/asahikawa/recovered/GameSocket$1	anonymous	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/HZYq	dev/asahikawa/recovered/other/Event034	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event034.java	
+a/HaTI1dWp9	dev/asahikawa/recovered/ClientMessage	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Hc54i9Pc	dev/asahikawa/recovered/other/Type035	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type035.java	修复编译、兼容性调整或安全编辑
+a/HnR6	dev/asahikawa/recovered/SignInDialog$2	anonymous	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/HzvVFXF6	dev/asahikawa/recovered/other/FontRenderer	inferred	edited	src/main/java/dev/asahikawa/recovered/other/FontRenderer.java	修复编译、兼容性调整或安全编辑
+a/I1Bf4y	dev/asahikawa/recovered/module/HUDModule$ColorMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HUDModule.java	
+a/I1zS	dev/asahikawa/recovered/TimerManager	Frog.TIMER	included	src/main/java/dev/asahikawa/recovered/TimerManager.java	
+a/IFXJ3M	dev/asahikawa/recovered/other/Type036	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type036.java	
+a/IHh0fhp	dev/asahikawa/recovered/Easing$11	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/IV0Ho9D	dev/asahikawa/recovered/module/PacketControlModule	constructor PacketControl	omitted		额外排除的封包或高风险功能
+a/Iid8b	dev/asahikawa/recovered/module/AutoPushModule$Phase	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoPushModule.java	
+a/Iy5CiLUb	dev/asahikawa/recovered/other/Type025$TeleportType	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type025.java	修复编译、兼容性调整或安全编辑
+a/Iy7Wm	dev/asahikawa/recovered/other/Type052$HandPose	InnerClasses	included	src/main/java/dev/asahikawa/recovered/other/Type052.java	
+a/J069h3	dev/asahikawa/recovered/other/ParticleRenderer$Burst	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/ParticleRenderer.java	修复编译、兼容性调整或安全编辑
+a/J125u4x	dev/asahikawa/recovered/module/PhaseModule	constructor Phase	included	src/main/java/dev/asahikawa/recovered/module/PhaseModule.java	
+a/J2MdSUy	dev/asahikawa/recovered/other/Type021$Style	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type021.java	修复编译、兼容性调整或安全编辑
+a/J4T90WMC	dev/asahikawa/recovered/other/Type037	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type037.java	
+a/J51n0Hs8l	dev/asahikawa/recovered/ConfigFiles	inferred	included	src/main/java/dev/asahikawa/recovered/ConfigFiles.java	
+a/J9VD1q4	dev/asahikawa/recovered/module/BreakESPModule	constructor BreakESP	included	src/main/java/dev/asahikawa/recovered/module/BreakESPModule.java	
+a/JM2Y0O4U	dev/asahikawa/recovered/module/AutoTrapModule	constructor AutoTrap	edited	src/main/java/dev/asahikawa/recovered/module/AutoTrapModule.java	修复编译、兼容性调整或安全编辑
+a/JPInr7Och	dev/asahikawa/recovered/module/AntiPacketModule	constructor AntiPacket	omitted		额外排除的封包或高风险功能
+a/JY9Uc4	dev/asahikawa/recovered/other/FontManager$3	anonymous	included	src/main/java/dev/asahikawa/recovered/other/FontManager.java	
+a/Jjl1422G	dev/asahikawa/recovered/module/AmbienceModule	constructor Ambience	included	src/main/java/dev/asahikawa/recovered/module/AmbienceModule.java	
+a/Jl29Nr9	dev/asahikawa/recovered/hud/Items	constructor Items	included	src/main/java/dev/asahikawa/recovered/hud/Items.java	
+a/K3722IN	dev/asahikawa/recovered/module/HighJumpPlusModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HighJumpPlusModule.java	
+a/K3foJ6QL	dev/asahikawa/recovered/module/AutoStringModule$Position	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoStringModule.java	修复编译、兼容性调整或安全编辑
+a/K3osKN	dev/asahikawa/recovered/other/Type038	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/K8te6S	dev/asahikawa/recovered/module/PacketLoggerModule	constructor PacketLogger	included	src/main/java/dev/asahikawa/recovered/module/PacketLoggerModule.java	
+a/KHEDC6X1	dev/asahikawa/recovered/EventBus$LambdaFactoryInfo	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/EventBus.java	修复编译、兼容性调整或安全编辑
+a/KUtx9n	dev/asahikawa/recovered/Easing$12	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/KWUA8l	dev/asahikawa/recovered/CheckFailure	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Kkurcn3	dev/asahikawa/recovered/module/LiquidGlassModule	constructor LiquidGlass	included	src/main/java/dev/asahikawa/recovered/module/LiquidGlassModule.java	
+a/LC775pQ12	dev/asahikawa/recovered/module/MovementSyncModule	constructor MovementSync	included	src/main/java/dev/asahikawa/recovered/module/MovementSyncModule.java	
+a/LD271S	dev/asahikawa/recovered/module/MaceSpoofModule$Mode	InnerClasses	omitted		额外排除的封包或高风险功能
+a/LJn62WU	dev/asahikawa/recovered/module/HoverSoundModule$Tone	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HoverSoundModule.java	
+a/M2f0edB	dev/asahikawa/recovered/module/FontsModule$Style$2	anonymous	included	src/main/java/dev/asahikawa/recovered/module/FontsModule.java	
+a/M8uKU	dev/asahikawa/recovered/other/Type048$Hub	InnerClasses	included	src/main/java/dev/asahikawa/recovered/other/Type048.java	
+a/MA317KHr	dev/asahikawa/recovered/module/SelfTrapModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SelfTrapModule.java	
+a/MC0z9vh7	dev/asahikawa/recovered/module/FovModule	constructor Fov	included	src/main/java/dev/asahikawa/recovered/module/FovModule.java	
+a/MEr6f	dev/asahikawa/recovered/other/Type039	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Mll4A5	dev/asahikawa/recovered/other/Type040	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/MvD1	dev/asahikawa/recovered/module/PhaseESPModule	constructor PhaseESP	included	src/main/java/dev/asahikawa/recovered/module/PhaseESPModule.java	
+a/N5IW3W	dev/asahikawa/recovered/module/NoSlowModule$Mode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/NoSlowModule.java	修复编译、兼容性调整或安全编辑
+a/NEzPFLb	dev/asahikawa/recovered/module/ReplenishModule	constructor Replenish	included	src/main/java/dev/asahikawa/recovered/module/ReplenishModule.java	
+a/NFn1	dev/asahikawa/recovered/module/MaceAuraModule$LagMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/MaceAuraModule.java	修复编译、兼容性调整或安全编辑
+a/NYVA	dev/asahikawa/recovered/module/MaceSpoofModule	constructor MaceSpoof	omitted		额外排除的封包或高风险功能
+a/NeI4v	dev/asahikawa/recovered/other/Type041	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type041.java	修复编译、兼容性调整或安全编辑
+a/NnWc	dev/asahikawa/recovered/module/ServerLaggerModule	constructor ServerLagger	excluded		干扰服务器
+a/Nz53K7p	dev/asahikawa/recovered/hud/Direction	constructor Direction	included	src/main/java/dev/asahikawa/recovered/hud/Direction.java	
+a/O2Ih	dev/asahikawa/recovered/module/PacketFlyModule$Type$1	anonymous	omitted		额外排除的封包或高风险功能
+a/O868	dev/asahikawa/recovered/TradeManager	Frog.TRADE	included	src/main/java/dev/asahikawa/recovered/TradeManager.java	
+a/OJvRY	dev/asahikawa/recovered/module/AutoArmorModule	constructor AutoArmor	edited	src/main/java/dev/asahikawa/recovered/module/AutoArmorModule.java	修复编译、兼容性调整或安全编辑
+a/OcIRK3	dev/asahikawa/recovered/module/ChatAppendModule	constructor ChatAppend	included	src/main/java/dev/asahikawa/recovered/module/ChatAppendModule.java	
+a/Okq99N1PS	dev/asahikawa/recovered/module/FollowerModule	constructor Follower	included	src/main/java/dev/asahikawa/recovered/module/FollowerModule.java	
+a/OnjsM	dev/asahikawa/recovered/ShaderManager$Shader	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ShaderManager.java	
+a/PINMSq46u	dev/asahikawa/recovered/other/KeyboardInputEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/KeyboardInputEvent.java	
+a/PTFq4	dev/asahikawa/recovered/module/BurrowModule	constructor Burrow	edited	src/main/java/dev/asahikawa/recovered/module/BurrowModule.java	修复编译、兼容性调整或安全编辑
+a/PmGXvv	dev/asahikawa/recovered/module/ChunkESPModule$DetectMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ChunkESPModule.java	
+a/PmR3pMDM	dev/asahikawa/recovered/command/BindsCommand	constructor binds	included	src/main/java/dev/asahikawa/recovered/command/BindsCommand.java	
+a/PoM4a51ko	dev/asahikawa/recovered/BreakManager$BreakData	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/BreakManager.java	修复编译、兼容性调整或安全编辑
+a/PwCbs5j3	dev/asahikawa/recovered/BlurManager	Frog.BLUR	included	src/main/java/dev/asahikawa/recovered/BlurManager.java	
+a/Pyk1tvS4	dev/asahikawa/recovered/module/AntiCheatModule$Motion	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AntiCheatModule.java	
+a/Q2N0jVjg	dev/asahikawa/recovered/module/SorterModule	constructor Sorter	included	src/main/java/dev/asahikawa/recovered/module/SorterModule.java	
+a/Q6YtdIxxW	dev/asahikawa/recovered/ClientModule$Category$7	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/Q8tinYj00	dev/asahikawa/recovered/module/AutoGoingModule$Coord	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoGoingModule.java	
+a/QK2lrZI	dev/asahikawa/recovered/module/BedCrafterModule	constructor BedCrafter	included	src/main/java/dev/asahikawa/recovered/module/BedCrafterModule.java	
+a/QM2Jp64d	dev/asahikawa/recovered/module/KillEffectModule$Style	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/KillEffectModule$Style.java	
+a/QP8X	dev/asahikawa/recovered/other/Type042	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type042.java	修复编译、兼容性调整或安全编辑
+a/QPlD3qs7	dev/asahikawa/recovered/module/BowBombModule	constructor BowBomb	omitted		额外排除的封包或高风险功能
+a/R4Ivny5v	dev/asahikawa/recovered/module/YawModule	constructor Yaw	included	src/main/java/dev/asahikawa/recovered/module/YawModule.java	
+a/RF6ZD75	dev/asahikawa/recovered/command/GcCommand	constructor gc	included	src/main/java/dev/asahikawa/recovered/command/GcCommand.java	
+a/RLM8m	dev/asahikawa/recovered/module/PacketMineModule$Page	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/PacketMineModule.java	修复编译、兼容性调整或安全编辑
+a/RX0o	dev/asahikawa/recovered/module/QuiverModule	constructor Quiver	included	src/main/java/dev/asahikawa/recovered/module/QuiverModule.java	
+a/RcFjX	dev/asahikawa/recovered/module/ElytraFlyModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyModule.java	
+a/Rf70YE	dev/asahikawa/recovered/module/FontsModule$Style$3	anonymous	included	src/main/java/dev/asahikawa/recovered/module/FontsModule.java	
+a/Rfc89	dev/asahikawa/recovered/CallBridges	inferred	inlined		转发调用已内联
+a/Rx9zCu7D9	dev/asahikawa/recovered/other/Type043	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type043.java	修复编译、兼容性调整或安全编辑
+a/Rzxi2S	dev/asahikawa/recovered/PacketEvent$Receive	InnerClasses	included	src/main/java/dev/asahikawa/recovered/PacketEvent.java	
+a/S0N48	dev/asahikawa/recovered/Easing$13	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/S4MJ9JFF	dev/asahikawa/recovered/module/AutoAnchorModule$AnchorRender	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoAnchorModule.java	修复编译、兼容性调整或安全编辑
+a/S4bI4SZ	dev/asahikawa/recovered/module/PacketFlyModule$Type$2	anonymous	omitted		额外排除的封包或高风险功能
+a/S8L4F	dev/asahikawa/recovered/other/Interface044	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Interface044.java	
+a/S8S6x	dev/asahikawa/recovered/PopManager	Frog.POP	edited	src/main/java/dev/asahikawa/recovered/PopManager.java	上一版静态清理有改动
+a/SFLO0	dev/asahikawa/recovered/module/PhaseESPModule$Type	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PhaseESPModule.java	
+a/SVm54	dev/asahikawa/recovered/other/Type009$ExposureRaycastContext	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type009.java	修复编译、兼容性调整或安全编辑
+a/Sj8u8Z6P1	dev/asahikawa/recovered/module/LavaFillerModule	constructor LavaFiller	included	src/main/java/dev/asahikawa/recovered/module/LavaFillerModule.java	
+a/SniZ3a	dev/asahikawa/recovered/module/SurroundModule	constructor Surround	included	src/main/java/dev/asahikawa/recovered/module/SurroundModule.java	
+a/SpeMsGw1	dev/asahikawa/recovered/IntroFrames	inferred	included	src/main/java/dev/asahikawa/recovered/IntroFrames.java	
+a/Sr9grX	dev/asahikawa/recovered/module/SprintModule	constructor Sprint	included	src/main/java/dev/asahikawa/recovered/module/SprintModule.java	
+a/T0hJ3n1	dev/asahikawa/recovered/ReleaseChecks	inferred	fail-closed	src/main/java/dev/asahikawa/recovered/ReleaseChecks.java	仅有拒绝调用的声明，未恢复认证实现
+a/T1Y95QpZY	dev/asahikawa/recovered/module/ElytraFlyMinusModule$FireWorkTweak	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyMinusModule.java	
+a/T53QF05	dev/asahikawa/recovered/other/AddParticleEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/AddParticleEvent.java	
+a/T8slmKE	dev/asahikawa/recovered/other/Type021$Ray	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type021.java	修复编译、兼容性调整或安全编辑
+a/T8y9gKw	dev/asahikawa/recovered/other/ParticleRenderer	inferred	edited	src/main/java/dev/asahikawa/recovered/other/ParticleRenderer.java	修复编译、兼容性调整或安全编辑
+a/T9uTc	dev/asahikawa/recovered/module/MaceAuraModule$RenderMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/MaceAuraModule.java	修复编译、兼容性调整或安全编辑
+a/TD9lNx	dev/asahikawa/recovered/other/MissingListenerFactoryException	inferred	edited	src/main/java/dev/asahikawa/recovered/other/MissingListenerFactoryException.java	上一版静态清理有改动
+a/TDLH08l	dev/asahikawa/recovered/hud/RegearBox	constructor RegearBox	included	src/main/java/dev/asahikawa/recovered/hud/RegearBox.java	
+a/TU87D07	dev/asahikawa/recovered/module/SprintModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SprintModule.java	
+a/TfrWv	dev/asahikawa/recovered/PacketEvent	inferred	included	src/main/java/dev/asahikawa/recovered/PacketEvent.java	
+a/Tg7608	dev/asahikawa/recovered/other/Event045	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event045.java	
+a/Toqo50N5	dev/asahikawa/recovered/other/Type046	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type046.java	
+a/TpdxYW8b7	dev/asahikawa/recovered/module/ChamsModule	constructor Chams	included	src/main/java/dev/asahikawa/recovered/module/ChamsModule.java	
+a/Tq5P3aI	dev/asahikawa/recovered/module/TwoDESPModule	constructor TwoDESP	edited	src/main/java/dev/asahikawa/recovered/module/TwoDESPModule.java	修复编译、兼容性调整或安全编辑
+a/Ttj8b	dev/asahikawa/recovered/module/MainOffhandModule	constructor MainOffhand	included	src/main/java/dev/asahikawa/recovered/module/MainOffhandModule.java	
+a/TwQq1994q	dev/asahikawa/recovered/ClientCommand	inferred	included	src/main/java/dev/asahikawa/recovered/ClientCommand.java	
+a/U7ir	dev/asahikawa/recovered/module/SpeedModule	constructor Speed	included	src/main/java/dev/asahikawa/recovered/module/SpeedModule.java	
+a/U8uSUh	dev/asahikawa/recovered/module/NoSlowModule$Bypass	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/NoSlowModule.java	修复编译、兼容性调整或安全编辑
+a/UNmDyo	dev/asahikawa/recovered/other/Event047	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event047.java	
+a/Um9iC	dev/asahikawa/recovered/module/SorterModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SorterModule.java	
+a/Uo45RH1	dev/asahikawa/recovered/module/IMBlockerModule$WindowsIme	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/IMBlockerModule.java	修复编译、兼容性调整或安全编辑
+a/UqTMu6	dev/asahikawa/recovered/ClientModule$Category$8	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/UxZkIhYf2	dev/asahikawa/recovered/module/AutoTrapDoorModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoTrapDoorModule.java	
+a/Uzv01	dev/asahikawa/recovered/other/FontManager$4	anonymous	included	src/main/java/dev/asahikawa/recovered/other/FontManager.java	
+a/V0lv6z	dev/asahikawa/recovered/module/TeleportLoggerModule$Pair	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/TeleportLoggerModule.java	
+a/V32Ua23	dev/asahikawa/recovered/module/BlinkModule	constructor Blink	included	src/main/java/dev/asahikawa/recovered/module/BlinkModule.java	
+a/V3Ff	dev/asahikawa/recovered/command/BindCommand	constructor bind	edited	src/main/java/dev/asahikawa/recovered/command/BindCommand.java	修复编译、兼容性调整或安全编辑
+a/V5K4YB	dev/asahikawa/recovered/other/Type048	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type048.java	
+a/V9G07	dev/asahikawa/recovered/other/Type083$1	anonymous	included	src/main/java/dev/asahikawa/recovered/other/Type083.java	
+a/VHLqZS	dev/asahikawa/recovered/module/AutoCrystalModule$Multipoint	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/VNK37E705	dev/asahikawa/recovered/module/HUDModule$Element	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HUDModule.java	
+a/VR5DC8Eb	dev/asahikawa/recovered/module/AutoAnchorModule$Page	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoAnchorModule.java	修复编译、兼容性调整或安全编辑
+a/VbHT6	dev/asahikawa/recovered/module/AutoRegearPlusModule	constructor AutoRegearPlus	edited	src/main/java/dev/asahikawa/recovered/module/AutoRegearPlusModule.java	修复编译、兼容性调整或安全编辑
+a/VjFfiI6I	dev/asahikawa/recovered/module/FastWebModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FastWebModule.java	
+a/VmDV2	dev/asahikawa/recovered/other/Interface049	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Interface049.java	
+a/Vmuw4d45C	dev/asahikawa/recovered/other/ClientTickEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/ClientTickEvent.java	
+a/VsJ8	dev/asahikawa/recovered/EnumUtil	inferred	included	src/main/java/dev/asahikawa/recovered/EnumUtil.java	
+a/W631Y	dev/asahikawa/recovered/module/AutoGoingModule	constructor AutoGoing	included	src/main/java/dev/asahikawa/recovered/module/AutoGoingModule.java	
+a/W9F5KNx	dev/asahikawa/recovered/GuiComponent	inferred	edited	src/main/java/dev/asahikawa/recovered/GuiComponent.java	修复编译、兼容性调整或安全编辑
+a/WJUG	dev/asahikawa/recovered/module/AutoTrapModule$Mode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoTrapModule.java	修复编译、兼容性调整或安全编辑
+a/WNv54E77	dev/asahikawa/recovered/module/AutoStringModule$When	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoStringModule.java	修复编译、兼容性调整或安全编辑
+a/WWVr9uUv	dev/asahikawa/recovered/module/MaceEffectModule	constructor MaceEffect	included	src/main/java/dev/asahikawa/recovered/module/MaceEffectModule.java	
+a/WZC6lAz	dev/asahikawa/recovered/hud/Navigator	constructor Navigator	included	src/main/java/dev/asahikawa/recovered/hud/Navigator.java	
+a/Wbr9Yk2IV	dev/asahikawa/recovered/module/ElytraFlyPlusModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyPlusModule.java	
+a/Wle536k9	dev/asahikawa/recovered/module/HoleSnapModule	constructor HoleSnap	included	src/main/java/dev/asahikawa/recovered/module/HoleSnapModule.java	
+a/WnR6	dev/asahikawa/recovered/module/SelfTrapModule	constructor SelfTrap	included	src/main/java/dev/asahikawa/recovered/module/SelfTrapModule.java	
+a/X85lavLWO	dev/asahikawa/recovered/EventBus	Frog.EVENT_BUS	edited	src/main/java/dev/asahikawa/recovered/EventBus.java	修复编译、兼容性调整或安全编辑
+a/X8q6	dev/asahikawa/recovered/module/AutoGoingModule$TargetDimension	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoGoingModule.java	
+a/X9iWI87O8	dev/asahikawa/recovered/module/FastWebModule	constructor FastWeb	included	src/main/java/dev/asahikawa/recovered/module/FastWebModule.java	
+a/XV48	dev/asahikawa/recovered/ShaderManager	Frog.SHADER	included	src/main/java/dev/asahikawa/recovered/ShaderManager.java	
+a/XhPS	dev/asahikawa/recovered/LocalStorage$Blob	InnerClasses	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Y4kdF1	dev/asahikawa/recovered/module/ClickGuiModule$FadeOut	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/Y6czF4NR	dev/asahikawa/recovered/module/FollowerModule$TargetESP	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FollowerModule.java	
+a/Y738BA33	dev/asahikawa/recovered/module/FakeFPSModule	constructor FakeFPS	included	src/main/java/dev/asahikawa/recovered/module/FakeFPSModule.java	
+a/Y82AI8	dev/asahikawa/recovered/module/AutoTrapDoorModule	constructor AutoTrapDoor	included	src/main/java/dev/asahikawa/recovered/module/AutoTrapDoorModule.java	
+a/Y8z17974P	dev/asahikawa/recovered/ModuleManager$ToggleBanner	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/ModuleManager.java	修复编译、兼容性调整或安全编辑
+a/YRJF7HODV	dev/asahikawa/recovered/module/HoleESPModule$Type	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HoleESPModule.java	
+a/YXou03j9	dev/asahikawa/recovered/module/AutoCrystalModule	constructor AutoCrystal	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/YY4z9m	dev/asahikawa/recovered/other/Type050	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type050.java	修复编译、兼容性调整或安全编辑
+a/YcKN	dev/asahikawa/recovered/module/AutoPotModule$AutoPotTick	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoPotModule.java	
+a/YsN9	dev/asahikawa/recovered/command/GamemodeCommand	constructor gamemode	included	src/main/java/dev/asahikawa/recovered/command/GamemodeCommand.java	
+a/Yt9nc	dev/asahikawa/recovered/PlayerManager	Frog.PLAYER	included	src/main/java/dev/asahikawa/recovered/PlayerManager.java	
+a/YuO6	dev/asahikawa/recovered/module/PlaceRenderModule$PlacePos	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PlaceRenderModule.java	
+a/Yxw1	dev/asahikawa/recovered/module/ClickGuiModule$Style	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/Z606	dev/asahikawa/recovered/SessionStorage$Session	InnerClasses	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/Z69g5R	dev/asahikawa/recovered/module/ClickGuiModule$Ui	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/ZZP4la	dev/asahikawa/recovered/module/AutoPushModule	constructor AutoPush	included	src/main/java/dev/asahikawa/recovered/module/AutoPushModule.java	
+a/ZeU681cAs	dev/asahikawa/recovered/XrayManager	Frog.XRAY	included	src/main/java/dev/asahikawa/recovered/XrayManager.java	
+a/Zf9pj	dev/asahikawa/recovered/other/Type051	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type051.java	修复编译、兼容性调整或安全编辑
+a/ZfFzeI	dev/asahikawa/recovered/other/Type052	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type052.java	
+a/Zo5Clt	dev/asahikawa/recovered/module/AutoReconnectModule	constructor AutoReconnect	edited	src/main/java/dev/asahikawa/recovered/module/AutoReconnectModule.java	上一版静态清理有改动
+a/a0LSFz	dev/asahikawa/recovered/module/PingSpoofModule	constructor PingSpoof	omitted		额外排除的封包或高风险功能
+a/a34iY9lnF	dev/asahikawa/recovered/command/PingCommand	constructor ping	included	src/main/java/dev/asahikawa/recovered/command/PingCommand.java	
+a/a504HUyXH	dev/asahikawa/recovered/module/StrafeModule	constructor Strafe	included	src/main/java/dev/asahikawa/recovered/module/StrafeModule.java	
+a/a98zG2	dev/asahikawa/recovered/module/AutoRotateModule	constructor AutoRotate	included	src/main/java/dev/asahikawa/recovered/module/AutoRotateModule.java	
+a/aCz5DO	dev/asahikawa/recovered/module/MaceEffectModule$CircleEffect	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/MaceEffectModule.java	
+a/aDxwe2	dev/asahikawa/recovered/other/Type053	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type053.java	
+a/aE3lz	dev/asahikawa/recovered/module/ESPModule	constructor ESP	edited	src/main/java/dev/asahikawa/recovered/module/ESPModule.java	修复编译、兼容性调整或安全编辑
+a/aF40Ap	dev/asahikawa/recovered/other/AttackEntityEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/AttackEntityEvent.java	
+a/aF4CQ6QRq	dev/asahikawa/recovered/GuiButton	inferred	included	src/main/java/dev/asahikawa/recovered/GuiButton.java	
+a/aZ2Y5H4O	dev/asahikawa/recovered/module/AutoCrystalModule$LethalState	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/arB3	dev/asahikawa/recovered/module/ESPModule$RenderMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/ESPModule.java	修复编译、兼容性调整或安全编辑
+a/b6MI	dev/asahikawa/recovered/module/PacketFlyModule$Type$3	anonymous	omitted		额外排除的封包或高风险功能
+a/b8TsUkm97	dev/asahikawa/recovered/ClientModule	inferred	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/b9kDU8	dev/asahikawa/recovered/module/TipsModule	constructor Tips	included	src/main/java/dev/asahikawa/recovered/module/TipsModule.java	
+a/bUvk	dev/asahikawa/recovered/module/TracersModule	constructor Tracers	included	src/main/java/dev/asahikawa/recovered/module/TracersModule.java	
+a/bw43e2fd	dev/asahikawa/recovered/module/PacketFlyModule$Type$4	anonymous	omitted		额外排除的封包或高风险功能
+a/c1Pt	dev/asahikawa/recovered/hud/Totems	constructor Totems	included	src/main/java/dev/asahikawa/recovered/hud/Totems.java	
+a/cARvAS1Hd	dev/asahikawa/recovered/module/AutoWebModule	constructor AutoWeb	included	src/main/java/dev/asahikawa/recovered/module/AutoWebModule.java	
+a/cCdS9vd	dev/asahikawa/recovered/LocalAccountInfo	inferred	excluded		本机个人信息采集
+a/cEmZ6	dev/asahikawa/recovered/module/AuraModule$TargetESP	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/cHXW7doZ	dev/asahikawa/recovered/module/FriendReplyModule	constructor FriendReply	edited	src/main/java/dev/asahikawa/recovered/module/FriendReplyModule.java	修复编译、兼容性调整或安全编辑
+a/cHqEM	dev/asahikawa/recovered/command/FriendCommand	constructor friend	edited	src/main/java/dev/asahikawa/recovered/command/FriendCommand.java	修复编译、兼容性调整或安全编辑
+a/cLj7029	dev/asahikawa/recovered/module/RocketExtendModule	constructor RocketExtend	included	src/main/java/dev/asahikawa/recovered/module/RocketExtendModule.java	
+a/cUkRg6	dev/asahikawa/recovered/module/HoverSoundModule	constructor HoverSound	included	src/main/java/dev/asahikawa/recovered/module/HoverSoundModule.java	
+a/co6V1u	dev/asahikawa/recovered/other/Enum054	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Enum054.java	
+a/d5bAibt1	dev/asahikawa/recovered/other/RenderTickEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/RenderTickEvent.java	
+a/dA55	dev/asahikawa/recovered/module/AutoNavigateModule	constructor AutoNavigate	included	src/main/java/dev/asahikawa/recovered/module/AutoNavigateModule.java	
+a/dIhk2AKLc	dev/asahikawa/recovered/module/OffhandModule$OffhandItem	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/OffhandModule.java	
+a/dK5XoT	dev/asahikawa/recovered/module/BowBombModule$exploitEn	InnerClasses	omitted		额外排除的封包或高风险功能
+a/dKQ3GN10	dev/asahikawa/recovered/other/Record055	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Record055.java	
+a/dMHFpKm	dev/asahikawa/recovered/module/TwoDESPModule$TwoDESPMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/TwoDESPModule.java	修复编译、兼容性调整或安全编辑
+a/dN7GI4INd	dev/asahikawa/recovered/ClientModule$Category	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/dTVAIn7	dev/asahikawa/recovered/module/XrayModule	constructor Xray	included	src/main/java/dev/asahikawa/recovered/module/XrayModule.java	
+a/dTfH6xkWf	dev/asahikawa/recovered/ChatReport	inferred	excluded		命令上报
+a/dYt3F7LT	dev/asahikawa/recovered/other/Type056	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type056.java	
+a/df1aDIu	dev/asahikawa/recovered/module/SyncBlockSpeedModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SyncBlockSpeedModule.java	
+a/dsJZo220n	dev/asahikawa/recovered/SignInDialog$3	anonymous	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/dt4VG	dev/asahikawa/recovered/BreakManager	Frog.BREAK	edited	src/main/java/dev/asahikawa/recovered/BreakManager.java	修复编译、兼容性调整或安全编辑
+a/e06040X	dev/asahikawa/recovered/module/HUDModule	constructor HUD	edited	src/main/java/dev/asahikawa/recovered/module/HUDModule.java	上一版静态清理有改动
+a/e32izN0E	dev/asahikawa/recovered/other/TotemParticleEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/TotemParticleEvent.java	
+a/e3411B	dev/asahikawa/recovered/module/PlaceRenderModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/PlaceRenderModule.java	
+a/e38C3	dev/asahikawa/recovered/NumberSetting	inferred	included	src/main/java/dev/asahikawa/recovered/NumberSetting.java	
+a/e8VTVUDrZ	dev/asahikawa/recovered/module/FastSwimModule	constructor FastSwim	included	src/main/java/dev/asahikawa/recovered/module/FastSwimModule.java	
+a/e8wX	dev/asahikawa/recovered/module/FakePlayerModule$PlayerState	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/FakePlayerModule.java	
+a/eSB57F88A	dev/asahikawa/recovered/module/MaceSpoofModule$InteractType	InnerClasses	omitted		额外排除的封包或高风险功能
+a/eYE19g	dev/asahikawa/recovered/module/TimerModule	constructor Timer	included	src/main/java/dev/asahikawa/recovered/module/TimerModule.java	
+a/etj401Et6	dev/asahikawa/recovered/module/SkyboxModule$Style	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SkyboxModule.java	
+a/euF55	dev/asahikawa/recovered/module/AutoCrystalModule$Sequential	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/f2HlPFj	dev/asahikawa/recovered/module/AutoStringModule	constructor AutoString	edited	src/main/java/dev/asahikawa/recovered/module/AutoStringModule.java	修复编译、兼容性调整或安全编辑
+a/f3hY6kxo	dev/asahikawa/recovered/Easing$14	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/f494	dev/asahikawa/recovered/other/Type057	placeholder	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/f7g7QTk	dev/asahikawa/recovered/other/PlayerTickEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/PlayerTickEvent.java	
+a/f7nAB7	dev/asahikawa/recovered/module/ShaderModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ShaderModule.java	
+a/f9LMgP89	dev/asahikawa/recovered/module/ShaderModule	constructor Shader	included	src/main/java/dev/asahikawa/recovered/module/ShaderModule.java	
+a/fByv	dev/asahikawa/recovered/module/AutoEZModule	constructor AutoEZ	included	src/main/java/dev/asahikawa/recovered/module/AutoEZModule.java	
+a/fEWB3	dev/asahikawa/recovered/command/XrayCommand	constructor xray	edited	src/main/java/dev/asahikawa/recovered/command/XrayCommand.java	修复编译、兼容性调整或安全编辑
+a/fEXNv	dev/asahikawa/recovered/module/XCarryModule	constructor XCarry	included	src/main/java/dev/asahikawa/recovered/module/XCarryModule.java	
+a/fsh69EU2	dev/asahikawa/recovered/module/IMBlockerModule$WindowsIme$Imm32	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/IMBlockerModule.java	修复编译、兼容性调整或安全编辑
+a/fx2a	dev/asahikawa/recovered/module/NoRenderModule	constructor NoRender	included	src/main/java/dev/asahikawa/recovered/module/NoRenderModule.java	
+a/g3LghSv	dev/asahikawa/recovered/ModuleManager	Frog.MODULE	edited	src/main/java/dev/asahikawa/recovered/ModuleManager.java	修复编译、兼容性调整或安全编辑
+a/g4gp0Z	dev/asahikawa/recovered/module/ProjectionModule$Target	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/ProjectionModule.java	修复编译、兼容性调整或安全编辑
+a/g70CW6Ty	dev/asahikawa/recovered/other/Type058	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type058.java	
+a/g9eBTj	dev/asahikawa/recovered/module/AutoTrapModule$TargetMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/AutoTrapModule.java	修复编译、兼容性调整或安全编辑
+a/gV1eP45h	dev/asahikawa/recovered/Easing	inferred	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/gf94A6m	dev/asahikawa/recovered/other/Type059	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type059.java	
+a/gm8UY	dev/asahikawa/recovered/other/Type060	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type060.java	
+a/h2p2	dev/asahikawa/recovered/module/HoleFillerModule	constructor HoleFiller	included	src/main/java/dev/asahikawa/recovered/module/HoleFillerModule.java	
+a/hGMcXKV	dev/asahikawa/recovered/module/FastEatModule	constructor FastEat	included	src/main/java/dev/asahikawa/recovered/module/FastEatModule.java	
+a/hM9R	dev/asahikawa/recovered/module/FastFallModule	constructor FastFall	edited	src/main/java/dev/asahikawa/recovered/module/FastFallModule.java	修复编译、兼容性调整或安全编辑
+a/hhRbTZ	dev/asahikawa/recovered/hud/InfoList	constructor InfoList	included	src/main/java/dev/asahikawa/recovered/hud/InfoList.java	
+a/hkIIj786	dev/asahikawa/recovered/module/NoGlintModule	constructor NoGlint	included	src/main/java/dev/asahikawa/recovered/module/NoGlintModule.java	
+a/i0yEd7h	dev/asahikawa/recovered/other/Type061	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type061.java	
+a/i4I0u42	dev/asahikawa/recovered/ServerManager	Frog.SERVER	included	src/main/java/dev/asahikawa/recovered/ServerManager.java	
+a/i88738Nb4	dev/asahikawa/recovered/module/MotionBlurModule	constructor MotionBlur	included	src/main/java/dev/asahikawa/recovered/module/MotionBlurModule.java	
+a/iDtv4Su	dev/asahikawa/recovered/other/Type021$Vertex	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type021.java	修复编译、兼容性调整或安全编辑
+a/iK2a7kv1K	dev/asahikawa/recovered/hud/Welcomer	constructor Welcomer	included	src/main/java/dev/asahikawa/recovered/hud/Welcomer.java	
+a/iM0mb	dev/asahikawa/recovered/ClientModule$Category$1	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/iPsU8q	dev/asahikawa/recovered/module/StepModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/StepModule.java	
+a/iR34l6aj	dev/asahikawa/recovered/module/AuraModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/iU2OZcE	dev/asahikawa/recovered/other/FadeAnimation	inferred	included	src/main/java/dev/asahikawa/recovered/other/FadeAnimation.java	
+a/ie18	dev/asahikawa/recovered/other/Event062	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event062.java	
+a/ih2tt	dev/asahikawa/recovered/module/ScaffoldModule	constructor Scaffold	included	src/main/java/dev/asahikawa/recovered/module/ScaffoldModule.java	
+a/ilVhi2	dev/asahikawa/recovered/module/PacketFlyModule$Phase	InnerClasses	omitted		额外排除的封包或高风险功能
+a/iqieEY	dev/asahikawa/recovered/other/Interface063	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Interface063.java	
+a/itq8r24O5	dev/asahikawa/recovered/module/FreecamModule	constructor Freecam	edited	src/main/java/dev/asahikawa/recovered/module/FreecamModule.java	修复编译、兼容性调整或安全编辑
+a/ivA6I8	dev/asahikawa/recovered/module/ClipModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClipModule.java	
+a/j1pF	dev/asahikawa/recovered/other/JumpEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/JumpEvent.java	
+a/j6Qt96k	dev/asahikawa/recovered/other/Enum064	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Enum064.java	
+a/jA13g	dev/asahikawa/recovered/module/ChunkESPModule	constructor ChunkESP	included	src/main/java/dev/asahikawa/recovered/module/ChunkESPModule.java	
+a/jC02QI6n	dev/asahikawa/recovered/module/ClientSettingModule	constructor ClientSetting	included	src/main/java/dev/asahikawa/recovered/module/ClientSettingModule.java	
+a/jI1ugh801	dev/asahikawa/recovered/other/Type065	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type065.java	
+a/jK3YWk9	dev/asahikawa/recovered/ModuleDescriptions	inferred	included	src/main/java/dev/asahikawa/recovered/ModuleDescriptions.java	
+a/jO9rTA	dev/asahikawa/recovered/module/NoFallModule$NoFallMode	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/NoFallModule.java	修复编译、兼容性调整或安全编辑
+a/jU323	dev/asahikawa/recovered/module/SelfTrapModule$SelfTrapTick	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SelfTrapModule.java	
+a/jXjTIF	dev/asahikawa/recovered/module/AutoMacePlusModule$LagMode	InnerClasses	omitted		额外排除的封包或高风险功能
+a/jo7L	dev/asahikawa/recovered/other/AmbientOcclusionEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/AmbientOcclusionEvent.java	
+a/k85M6R2Ag	dev/asahikawa/recovered/module/AntiCheatModule	constructor AntiCheat	included	src/main/java/dev/asahikawa/recovered/module/AntiCheatModule.java	
+a/k8jvqLA0s	dev/asahikawa/recovered/other/Type066	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type066.java	
+a/kFf1P	dev/asahikawa/recovered/module/ElytraFlyPlusModule	constructor ElytraFly+	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyPlusModule.java	
+a/kV39E65	dev/asahikawa/recovered/module/AutoCrystalModule$AutoSwap	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/kWS69x	dev/asahikawa/recovered/module/NukerModule	constructor Nuker	edited	src/main/java/dev/asahikawa/recovered/module/NukerModule.java	修复编译、兼容性调整或安全编辑
+a/ku6d	dev/asahikawa/recovered/Easing$15	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/lMKGwQr47	dev/asahikawa/recovered/module/AutoBengDuanModule	constructor AutoBengDuan	omitted		额外排除的封包或高风险功能
+a/lbfWSc2	dev/asahikawa/recovered/module/ClientSettingModule$Page	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClientSettingModule.java	
+a/lh3it0Q	dev/asahikawa/recovered/other/Type067	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type067.java	
+a/lp104	dev/asahikawa/recovered/HoleManager	Frog.HOLE	included	src/main/java/dev/asahikawa/recovered/HoleManager.java	
+a/lx8p	dev/asahikawa/recovered/other/Type050$Snowflake	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type050.java	修复编译、兼容性调整或安全编辑
+a/m2zeu	dev/asahikawa/recovered/other/Event068	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event068.java	
+a/mEKh	dev/asahikawa/recovered/ReleaseSignature	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/mEXJ	dev/asahikawa/recovered/module/ClientSettingModule$Style	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClientSettingModule.java	
+a/mHuu0E	dev/asahikawa/recovered/other/Type069	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type069.java	
+a/mh7S62s	dev/asahikawa/recovered/other/FontRenderer$DrawEntry	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/FontRenderer.java	修复编译、兼容性调整或安全编辑
+a/msYwd	dev/asahikawa/recovered/module/NoTerrainScreenModule	constructor NoTerrainScreen	included	src/main/java/dev/asahikawa/recovered/module/NoTerrainScreenModule.java	
+a/n30H2	dev/asahikawa/recovered/module/PopChamsModule	constructor PopChams	included	src/main/java/dev/asahikawa/recovered/module/PopChamsModule.java	
+a/n3Uhpm	dev/asahikawa/recovered/other/ClientLoadedEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/ClientLoadedEvent.java	
+a/n5M53BeV8	dev/asahikawa/recovered/CommandManager	Frog.COMMAND	edited	src/main/java/dev/asahikawa/recovered/CommandManager.java	上一版静态清理有改动
+a/n7WsN6	dev/asahikawa/recovered/module/POPEZModule	constructor POPEZ	included	src/main/java/dev/asahikawa/recovered/module/POPEZModule.java	
+a/n9TYpBN0	dev/asahikawa/recovered/module/AntiVoidModule	constructor AntiVoid	included	src/main/java/dev/asahikawa/recovered/module/AntiVoidModule.java	
+a/nEWJPi50	dev/asahikawa/recovered/other/Interface070	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Interface070.java	
+a/nc4ud	dev/asahikawa/recovered/other/Type071	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type071.java	
+a/ng9I53	dev/asahikawa/recovered/Easing$16	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/nja0F2F	dev/asahikawa/recovered/RotationManager	Frog.ROTATION	included	src/main/java/dev/asahikawa/recovered/RotationManager.java	
+a/nucTi9io	dev/asahikawa/recovered/FriendManager	Frog.FRIEND	included	src/main/java/dev/asahikawa/recovered/FriendManager.java	
+a/oE1r	dev/asahikawa/recovered/other/Type009$RaycastFactory	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/other/Type009.java	修复编译、兼容性调整或安全编辑
+a/oWKBd2Cyb	dev/asahikawa/recovered/module/TargetFollowModule	constructor TargetFollow	included	src/main/java/dev/asahikawa/recovered/module/TargetFollowModule.java	
+a/oaX9wRqJ	dev/asahikawa/recovered/module/NameTagsModule	constructor NameTags	edited	src/main/java/dev/asahikawa/recovered/module/NameTagsModule.java	修复编译、兼容性调整或安全编辑
+a/oaav7	dev/asahikawa/recovered/module/ShaderModule$DecoratorType	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ShaderModule.java	
+a/ofFGaal5	dev/asahikawa/recovered/other/GlyphAtlas	inferred	edited	src/main/java/dev/asahikawa/recovered/other/GlyphAtlas.java	修复编译、兼容性调整或安全编辑
+a/opKX4e6s	dev/asahikawa/recovered/Easing$17	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/or06W5v8R	dev/asahikawa/recovered/other/Type072	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type072.java	
+a/p318m9	dev/asahikawa/recovered/module/AutoCrystalModule$Silent	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/p7yb	dev/asahikawa/recovered/ExitHandler	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/pBOjwT3	dev/asahikawa/recovered/module/FakePlayerModule	constructor FakePlayer	included	src/main/java/dev/asahikawa/recovered/module/FakePlayerModule.java	
+a/pIoT8b98	dev/asahikawa/recovered/other/Enum073	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Enum073.java	
+a/pKC3	dev/asahikawa/recovered/other/Type074	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type074.java	修复编译、兼容性调整或安全编辑
+a/pL3iix	dev/asahikawa/recovered/other/Type075	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type075.java	
+a/pjOG8c4l3	dev/asahikawa/recovered/Easing$18	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/q0AW4N1YD	dev/asahikawa/recovered/module/PanicModule	constructor Panic	edited	src/main/java/dev/asahikawa/recovered/module/PanicModule.java	修复编译、兼容性调整或安全编辑
+a/qH8vNF	dev/asahikawa/recovered/module/ElytraFlyPlusModule$FreezeMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyPlusModule.java	
+a/qI9j	dev/asahikawa/recovered/command/TpCommand	constructor tp	included	src/main/java/dev/asahikawa/recovered/command/TpCommand.java	
+a/qT0AnCkW2	dev/asahikawa/recovered/module/ClickGuiModule$BackgroundStyle	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClickGuiModule.java	
+a/qik4eIKF	dev/asahikawa/recovered/other/Type076	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type076.java	修复编译、兼容性调整或安全编辑
+a/qo6Q88	dev/asahikawa/recovered/module/SkyRepairModule	constructor SkyRepair	included	src/main/java/dev/asahikawa/recovered/module/SkyRepairModule.java	
+a/r02Z	dev/asahikawa/recovered/module/AutoLevitationModule	constructor AutoLevitation	included	src/main/java/dev/asahikawa/recovered/module/AutoLevitationModule.java	
+a/r154	dev/asahikawa/recovered/Easing$19	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/r4yZ0JZ8W	dev/asahikawa/recovered/module/SkinFlickerModule	constructor SkinFlicker	included	src/main/java/dev/asahikawa/recovered/module/SkinFlickerModule.java	
+a/r74NSEOk	dev/asahikawa/recovered/command/ClipCommand	constructor clip	included	src/main/java/dev/asahikawa/recovered/command/ClipCommand.java	
+a/r9rVc	dev/asahikawa/recovered/Easing$20	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/rCyVMwhiA	dev/asahikawa/recovered/module/PacketFlyModule$Type$5	anonymous	omitted		额外排除的封包或高风险功能
+a/rJl1Lyx	dev/asahikawa/recovered/module/AutoReconnectModule$1	anonymous	included	src/main/java/dev/asahikawa/recovered/module/AutoReconnectModule.java	
+a/rb86	dev/asahikawa/recovered/ClientModule$1	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/rba6	dev/asahikawa/recovered/module/ClientSettingModule$StackDir	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ClientSettingModule.java	
+a/rhhg9d	dev/asahikawa/recovered/module/PacketEatModule	constructor PacketEat	included	src/main/java/dev/asahikawa/recovered/module/PacketEatModule.java	
+a/rlH993	dev/asahikawa/recovered/other/Type077	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type077.java	
+a/rnx8W2fN	dev/asahikawa/recovered/module/AutoCrystalModule$DamageResult	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/rpH9IW1	dev/asahikawa/recovered/module/PacketMineModule$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/module/PacketMineModule.java	修复编译、兼容性调整或安全编辑
+a/rt89ml6K	dev/asahikawa/recovered/module/ProjectionModule	constructor Projection	edited	src/main/java/dev/asahikawa/recovered/module/ProjectionModule.java	修复编译、兼容性调整或安全编辑
+a/s6I5R7wjV	dev/asahikawa/recovered/module/AuraModule$TargetMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AuraModule.java	
+a/s79tln	dev/asahikawa/recovered/LambdaListener$Factory	InnerClasses	included	src/main/java/dev/asahikawa/recovered/LambdaListener.java	
+a/s8b1o	dev/asahikawa/recovered/module/CrosshairModule	constructor Crosshair	included	src/main/java/dev/asahikawa/recovered/module/CrosshairModule.java	
+a/s99Q	dev/asahikawa/recovered/module/ElytraFlyMinusModule	constructor ElytraFly-	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyMinusModule.java	
+a/sHM3y2eTD	dev/asahikawa/recovered/other/Type078	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type078.java	修复编译、兼容性调整或安全编辑
+a/sMRt0P	dev/asahikawa/recovered/module/ElytraFlyModule	constructor ElytraFly	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyModule.java	
+a/saF891T1G	dev/asahikawa/recovered/module/TotemParticleModule	constructor TotemParticle	included	src/main/java/dev/asahikawa/recovered/module/TotemParticleModule.java	
+a/se6c5D	dev/asahikawa/recovered/module/ShulkerViewerModule	constructor ShulkerViewer	edited	src/main/java/dev/asahikawa/recovered/module/ShulkerViewerModule.java	修复编译、兼容性调整或安全编辑
+a/sfAB4ZGQv	dev/asahikawa/recovered/module/HighLightModule	constructor HighLight	included	src/main/java/dev/asahikawa/recovered/module/HighLightModule.java	
+a/shVjSAnB	dev/asahikawa/recovered/module/AntiWeakModule$SwapMode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AntiWeakModule.java	
+a/so953	dev/asahikawa/recovered/module/PunctuationModule$Spot	InnerClasses	edited	src/main/java/dev/asahikawa/recovered/module/PunctuationModule.java	修复编译、兼容性调整或安全编辑
+a/t599pr	dev/asahikawa/recovered/module/PingSpoofModule$CustomPacket	InnerClasses	omitted		额外排除的封包或高风险功能
+a/t6WUsRR1l	dev/asahikawa/recovered/other/Type079	placeholder	edited	src/main/java/dev/asahikawa/recovered/other/Type079.java	修复编译、兼容性调整或安全编辑
+a/t80Pm	dev/asahikawa/recovered/other/ScreenChangeEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/ScreenChangeEvent.java	
+a/t84b97	dev/asahikawa/recovered/module/PistonCrystalModule	constructor PistonCrystal	edited	src/main/java/dev/asahikawa/recovered/module/PistonCrystalModule.java	修复编译、兼容性调整或安全编辑
+a/t97Ky3	dev/asahikawa/recovered/CleanerManager	Frog.CLEANER	included	src/main/java/dev/asahikawa/recovered/CleanerManager.java	
+a/tP86v	dev/asahikawa/recovered/other/HeldItemRenderEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/HeldItemRenderEvent.java	
+a/tsZTX8	dev/asahikawa/recovered/other/Type080	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type080.java	
+a/tw7X	dev/asahikawa/recovered/module/SafeWalkModule	constructor SafeWalk	included	src/main/java/dev/asahikawa/recovered/module/SafeWalkModule.java	
+a/u0KY	dev/asahikawa/recovered/ShaderManager$MyFramebuffer	InnerClasses	included	src/main/java/dev/asahikawa/recovered/ShaderManager$MyFramebuffer.java	
+a/u2K4c	dev/asahikawa/recovered/NamedFeature	inferred	included	src/main/java/dev/asahikawa/recovered/NamedFeature.java	
+a/u3wqB	dev/asahikawa/recovered/module/HighJumpPlusModule	constructor HighJump+	included	src/main/java/dev/asahikawa/recovered/module/HighJumpPlusModule.java	
+a/ufj261s4	dev/asahikawa/recovered/module/NoJumpDelayModule	constructor NoJumpDelay	included	src/main/java/dev/asahikawa/recovered/module/NoJumpDelayModule.java	
+a/v1EGRiL9o	dev/asahikawa/recovered/module/AutoCrystalModule$Instant	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/AutoCrystalModule.java	
+a/vFOjyQhAW	dev/asahikawa/recovered/other/Event081	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event081.java	
+a/vMnew1xD6	dev/asahikawa/recovered/module/SkinFlickerModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/SkinFlickerModule.java	
+a/vO3aGt7aY	dev/asahikawa/recovered/other/Type082	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type082.java	
+a/vqmmRpxmK	dev/asahikawa/recovered/module/NoSlowModule	constructor NoSlow	edited	src/main/java/dev/asahikawa/recovered/module/NoSlowModule.java	修复编译、兼容性调整或安全编辑
+a/w07ESoU	dev/asahikawa/recovered/module/AutoToolModule	constructor AutoTool	included	src/main/java/dev/asahikawa/recovered/module/AutoToolModule.java	
+a/w0D1S24EA	dev/asahikawa/recovered/module/AntiWeakModule	constructor AntiWeak	included	src/main/java/dev/asahikawa/recovered/module/AntiWeakModule.java	
+a/wGULs	dev/asahikawa/recovered/Easing$21	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/wHxP3y	dev/asahikawa/recovered/module/FlyModule	constructor Fly	included	src/main/java/dev/asahikawa/recovered/module/FlyModule.java	
+a/wLAMbtj3u	dev/asahikawa/recovered/command/KitCommand	constructor kit	edited	src/main/java/dev/asahikawa/recovered/command/KitCommand.java	修复编译、兼容性调整或安全编辑
+a/wNZ3E3SZ9	dev/asahikawa/recovered/module/BaritoneModule	constructor Baritone	included	src/main/java/dev/asahikawa/recovered/module/BaritoneModule.java	
+a/wU9L2X	dev/asahikawa/recovered/ClientModule$Category$2	anonymous	included	src/main/java/dev/asahikawa/recovered/ClientModule.java	
+a/wgCaFa	dev/asahikawa/recovered/other/BlockPlaceEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/BlockPlaceEvent.java	
+a/wqUJ3wE	dev/asahikawa/recovered/module/TeleportLoggerModule	constructor TeleportLogger	included	src/main/java/dev/asahikawa/recovered/module/TeleportLoggerModule.java	
+a/wuV5r	dev/asahikawa/recovered/other/Type083	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type083.java	
+a/ww1E6X84	dev/asahikawa/recovered/PacketEvent$Send	InnerClasses	included	src/main/java/dev/asahikawa/recovered/PacketEvent.java	
+a/x161LvA	dev/asahikawa/recovered/module/FontsModule	constructor Fonts	included	src/main/java/dev/asahikawa/recovered/module/FontsModule.java	
+a/x24Hd	dev/asahikawa/recovered/other/Type084	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type084.java	
+a/x6cl0JeH	dev/asahikawa/recovered/module/AutoMacePlusModule$FastMode	InnerClasses	omitted		额外排除的封包或高风险功能
+a/xL0xJYD33	dev/asahikawa/recovered/KeybindSetting	inferred	included	src/main/java/dev/asahikawa/recovered/KeybindSetting.java	
+a/xPJ4B97	dev/asahikawa/recovered/module/PunctuationModule	constructor Punctuation	edited	src/main/java/dev/asahikawa/recovered/module/PunctuationModule.java	标点聊天分享默认关闭，清空原始预设值
+a/xb6izI	dev/asahikawa/recovered/module/AutoAnchorModule	constructor AutoAnchor	edited	src/main/java/dev/asahikawa/recovered/module/AutoAnchorModule.java	修复编译、兼容性调整或安全编辑
+a/xe96AR7	dev/asahikawa/recovered/other/Type009$1	anonymous	edited	src/main/java/dev/asahikawa/recovered/other/Type009.java	修复编译、兼容性调整或安全编辑
+a/xgaoex	dev/asahikawa/recovered/other/Type085	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Type085.java	
+a/xzseq	dev/asahikawa/recovered/other/FireworkTickEvent	inferred	included	src/main/java/dev/asahikawa/recovered/other/FireworkTickEvent.java	
+a/yDJgU8oa	dev/asahikawa/recovered/other/Event086	placeholder	included	src/main/java/dev/asahikawa/recovered/other/Event086.java	
+a/yGEE8A	dev/asahikawa/recovered/module/HUDModule$Info	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/HUDModule.java	
+a/yh2v	dev/asahikawa/recovered/module/VClipModule$Mode	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/VClipModule.java	
+a/ypxr9y9	dev/asahikawa/recovered/module/AntiSlowFallingModule	constructor AntiSlowFalling	included	src/main/java/dev/asahikawa/recovered/module/AntiSlowFallingModule.java	
+a/yzlj	dev/asahikawa/recovered/module/AutoKitModule	constructor AutoKit	included	src/main/java/dev/asahikawa/recovered/module/AutoKitModule.java	
+a/z0pg	dev/asahikawa/recovered/BooleanSetting	inferred	included	src/main/java/dev/asahikawa/recovered/BooleanSetting.java	
+a/z1B2	dev/asahikawa/recovered/module/ElytraFlyPlusModule$RotationHoldHandler	InnerClasses	included	src/main/java/dev/asahikawa/recovered/module/ElytraFlyPlusModule.java	
+a/z3p2	dev/asahikawa/recovered/SignInDialog	inferred	excluded		认证、存储、消息传输或相关辅助类，未纳入本次构建
+a/z4BfBA	dev/asahikawa/recovered/module/InfiniteTridentModule	constructor InfiniteTrident	omitted		额外排除的封包或高风险功能
+a/z4m32Dci9	dev/asahikawa/recovered/Easing$22	anonymous	included	src/main/java/dev/asahikawa/recovered/Easing.java	
+a/zEza	dev/asahikawa/recovered/HudModule	inferred	included	src/main/java/dev/asahikawa/recovered/HudModule.java	
+a/zeCg	dev/asahikawa/recovered/ModuleText4	inferred	edited	src/main/java/dev/asahikawa/recovered/ModuleText4.java	上一版静态清理有改动
+a/zr24ObZ	dev/asahikawa/recovered/Animation	inferred	included	src/main/java/dev/asahikawa/recovered/Animation.java	
+dev/asahikawa/Frog	dev/asahikawa/Frog	preserved	edited	src/main/java/dev/asahikawa/Frog.java	上一版静态清理有改动
+dev/asahikawa/asm/accessors/IChatHud	dev/asahikawa/asm/accessors/IChatHud	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IChatHud.java	
+dev/asahikawa/asm/accessors/IClientPlayerEntity	dev/asahikawa/asm/accessors/IClientPlayerEntity	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IClientPlayerEntity.java	
+dev/asahikawa/asm/accessors/IClientPlayerInteractionManager	dev/asahikawa/asm/accessors/IClientPlayerInteractionManager	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IClientPlayerInteractionManager.java	
+dev/asahikawa/asm/accessors/ICloseHandledScreenC2SPacket	dev/asahikawa/asm/accessors/ICloseHandledScreenC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/ICloseHandledScreenC2SPacket.java	
+dev/asahikawa/asm/accessors/ICommonPongC2SPacket	dev/asahikawa/asm/accessors/ICommonPongC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/ICommonPongC2SPacket.java	
+dev/asahikawa/asm/accessors/IContainerComponent	dev/asahikawa/asm/accessors/IContainerComponent	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IContainerComponent.java	
+dev/asahikawa/asm/accessors/IEntity	dev/asahikawa/asm/accessors/IEntity	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IEntity.java	
+dev/asahikawa/asm/accessors/IEntityVelocityUpdateS2CPacket	dev/asahikawa/asm/accessors/IEntityVelocityUpdateS2CPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IEntityVelocityUpdateS2CPacket.java	
+dev/asahikawa/asm/accessors/IExplosion	dev/asahikawa/asm/accessors/IExplosion	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IExplosion.java	
+dev/asahikawa/asm/accessors/IExplosionS2CPacket	dev/asahikawa/asm/accessors/IExplosionS2CPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IExplosionS2CPacket.java	
+dev/asahikawa/asm/accessors/IFireworkRocketEntity	dev/asahikawa/asm/accessors/IFireworkRocketEntity	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IFireworkRocketEntity.java	
+dev/asahikawa/asm/accessors/IGameRenderer	dev/asahikawa/asm/accessors/IGameRenderer	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IGameRenderer.java	
+dev/asahikawa/asm/accessors/IHandSwingC2SPacket	dev/asahikawa/asm/accessors/IHandSwingC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IHandSwingC2SPacket.java	
+dev/asahikawa/asm/accessors/IHeldItemRenderer	dev/asahikawa/asm/accessors/IHeldItemRenderer	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IHeldItemRenderer.java	
+dev/asahikawa/asm/accessors/IItemRenderer	dev/asahikawa/asm/accessors/IItemRenderer	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IItemRenderer.java	
+dev/asahikawa/asm/accessors/ILivingEntity	dev/asahikawa/asm/accessors/ILivingEntity	preserved	included	src/main/java/dev/asahikawa/asm/accessors/ILivingEntity.java	
+dev/asahikawa/asm/accessors/IMinecraftClient	dev/asahikawa/asm/accessors/IMinecraftClient	preserved	edited	src/main/java/dev/asahikawa/asm/accessors/IMinecraftClient.java	上一版静态清理有改动
+dev/asahikawa/asm/accessors/IModelPart	dev/asahikawa/asm/accessors/IModelPart	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IModelPart.java	
+dev/asahikawa/asm/accessors/IModelPartCuboid	dev/asahikawa/asm/accessors/IModelPartCuboid	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IModelPartCuboid.java	
+dev/asahikawa/asm/accessors/INativeImage	dev/asahikawa/asm/accessors/INativeImage	preserved	included	src/main/java/dev/asahikawa/asm/accessors/INativeImage.java	
+dev/asahikawa/asm/accessors/IPlayerActionC2SPacket	dev/asahikawa/asm/accessors/IPlayerActionC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerActionC2SPacket.java	
+dev/asahikawa/asm/accessors/IPlayerEntityModel	dev/asahikawa/asm/accessors/IPlayerEntityModel	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerEntityModel.java	
+dev/asahikawa/asm/accessors/IPlayerInteractBlockC2SPacket	dev/asahikawa/asm/accessors/IPlayerInteractBlockC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerInteractBlockC2SPacket.java	
+dev/asahikawa/asm/accessors/IPlayerInteractEntityC2SPacket	dev/asahikawa/asm/accessors/IPlayerInteractEntityC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerInteractEntityC2SPacket.java	
+dev/asahikawa/asm/accessors/IPlayerInteractItemC2SPacket	dev/asahikawa/asm/accessors/IPlayerInteractItemC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerInteractItemC2SPacket.java	
+dev/asahikawa/asm/accessors/IPlayerMoveC2SPacket	dev/asahikawa/asm/accessors/IPlayerMoveC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerMoveC2SPacket.java	
+dev/asahikawa/asm/accessors/IPlayerPositionLookS2CPacket	dev/asahikawa/asm/accessors/IPlayerPositionLookS2CPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPlayerPositionLookS2CPacket.java	
+dev/asahikawa/asm/accessors/IPostEffectProcessor	dev/asahikawa/asm/accessors/IPostEffectProcessor	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPostEffectProcessor.java	
+dev/asahikawa/asm/accessors/IPostProcessShader	dev/asahikawa/asm/accessors/IPostProcessShader	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IPostProcessShader.java	
+dev/asahikawa/asm/accessors/IScreen	dev/asahikawa/asm/accessors/IScreen	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IScreen.java	
+dev/asahikawa/asm/accessors/IScreenHandler	dev/asahikawa/asm/accessors/IScreenHandler	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IScreenHandler.java	
+dev/asahikawa/asm/accessors/ISimpleRegistry	dev/asahikawa/asm/accessors/ISimpleRegistry	preserved	included	src/main/java/dev/asahikawa/asm/accessors/ISimpleRegistry.java	
+dev/asahikawa/asm/accessors/IUpdateSelectedSlotC2SPacket	dev/asahikawa/asm/accessors/IUpdateSelectedSlotC2SPacket	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IUpdateSelectedSlotC2SPacket.java	
+dev/asahikawa/asm/accessors/IVec3d	dev/asahikawa/asm/accessors/IVec3d	preserved	included	src/main/java/dev/asahikawa/asm/accessors/IVec3d.java	
+dev/asahikawa/asm/mixins/MixinAbstractBlock	dev/asahikawa/asm/mixins/MixinAbstractBlock	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinAbstractBlock.java	
+dev/asahikawa/asm/mixins/MixinAbstractBlockRenderContext	dev/asahikawa/asm/mixins/MixinAbstractBlockRenderContext	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinAbstractBlockRenderContext.java	
+dev/asahikawa/asm/mixins/MixinAbstractBlockState	dev/asahikawa/asm/mixins/MixinAbstractBlockState	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinAbstractBlockState.java	
+dev/asahikawa/asm/mixins/MixinAbstractHorseEntity	dev/asahikawa/asm/mixins/MixinAbstractHorseEntity	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinAbstractHorseEntity.java	
+dev/asahikawa/asm/mixins/MixinArmorFeatureRenderer	dev/asahikawa/asm/mixins/MixinArmorFeatureRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinArmorFeatureRenderer.java	
+dev/asahikawa/asm/mixins/MixinBackgroundRenderer	dev/asahikawa/asm/mixins/MixinBackgroundRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBackgroundRenderer.java	
+dev/asahikawa/asm/mixins/MixinBiome	dev/asahikawa/asm/mixins/MixinBiome	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBiome.java	
+dev/asahikawa/asm/mixins/MixinBiomeEffects	dev/asahikawa/asm/mixins/MixinBiomeEffects	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBiomeEffects.java	
+dev/asahikawa/asm/mixins/MixinBlock	dev/asahikawa/asm/mixins/MixinBlock	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBlock.java	
+dev/asahikawa/asm/mixins/MixinBlockEntityRenderDispatcher	dev/asahikawa/asm/mixins/MixinBlockEntityRenderDispatcher	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBlockEntityRenderDispatcher.java	
+dev/asahikawa/asm/mixins/MixinBlockItem	dev/asahikawa/asm/mixins/MixinBlockItem	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBlockItem.java	
+dev/asahikawa/asm/mixins/MixinBlockModelRenderer	dev/asahikawa/asm/mixins/MixinBlockModelRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBlockModelRenderer.java	
+dev/asahikawa/asm/mixins/MixinBlockState	dev/asahikawa/asm/mixins/MixinBlockState	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBlockState.java	
+dev/asahikawa/asm/mixins/MixinBuiltinModelItemRendererGlint	dev/asahikawa/asm/mixins/MixinBuiltinModelItemRendererGlint	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinBuiltinModelItemRendererGlint.java	
+dev/asahikawa/asm/mixins/MixinCamera	dev/asahikawa/asm/mixins/MixinCamera	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinCamera.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinChatHud	dev/asahikawa/asm/mixins/MixinChatHud	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinChatHud.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinChatHudLine	dev/asahikawa/asm/mixins/MixinChatHudLine	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinChatHudLine.java	
+dev/asahikawa/asm/mixins/MixinChatHudLineVisible	dev/asahikawa/asm/mixins/MixinChatHudLineVisible	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinChatHudLineVisible.java	
+dev/asahikawa/asm/mixins/MixinChatInputSuggestor	dev/asahikawa/asm/mixins/MixinChatInputSuggestor	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinChatInputSuggestor.java	
+dev/asahikawa/asm/mixins/MixinChunkOcclusionDataBuilder	dev/asahikawa/asm/mixins/MixinChunkOcclusionDataBuilder	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinChunkOcclusionDataBuilder.java	
+dev/asahikawa/asm/mixins/MixinClientConnection	dev/asahikawa/asm/mixins/MixinClientConnection	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinClientConnection.java	
+dev/asahikawa/asm/mixins/MixinClientPlayNetworkHandler	dev/asahikawa/asm/mixins/MixinClientPlayNetworkHandler	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinClientPlayNetworkHandler.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinClientPlayerEntity	dev/asahikawa/asm/mixins/MixinClientPlayerEntity	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinClientPlayerEntity.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinClientPlayerInteractionManager	dev/asahikawa/asm/mixins/MixinClientPlayerInteractionManager	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinClientPlayerInteractionManager.java	
+dev/asahikawa/asm/mixins/MixinClientWorld	dev/asahikawa/asm/mixins/MixinClientWorld	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinClientWorld.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinCobwebBlock	dev/asahikawa/asm/mixins/MixinCobwebBlock	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinCobwebBlock.java	
+dev/asahikawa/asm/mixins/MixinConnectScreen	dev/asahikawa/asm/mixins/MixinConnectScreen	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinConnectScreen.java	
+dev/asahikawa/asm/mixins/MixinDimensionEffects	dev/asahikawa/asm/mixins/MixinDimensionEffects	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinDimensionEffects.java	
+dev/asahikawa/asm/mixins/MixinDisconnectedScreen	dev/asahikawa/asm/mixins/MixinDisconnectedScreen	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinDisconnectedScreen.java	
+dev/asahikawa/asm/mixins/MixinDrawContext	dev/asahikawa/asm/mixins/MixinDrawContext	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinDrawContext.java	
+dev/asahikawa/asm/mixins/MixinElytraFeatureRendererGlint	dev/asahikawa/asm/mixins/MixinElytraFeatureRendererGlint	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinElytraFeatureRendererGlint.java	
+dev/asahikawa/asm/mixins/MixinEndCrystalEntityRenderer	dev/asahikawa/asm/mixins/MixinEndCrystalEntityRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinEndCrystalEntityRenderer.java	
+dev/asahikawa/asm/mixins/MixinEntity	dev/asahikawa/asm/mixins/MixinEntity	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinEntity.java	
+dev/asahikawa/asm/mixins/MixinEntityRenderDispatcher	dev/asahikawa/asm/mixins/MixinEntityRenderDispatcher	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinEntityRenderDispatcher.java	
+dev/asahikawa/asm/mixins/MixinEntityRenderer	dev/asahikawa/asm/mixins/MixinEntityRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinEntityRenderer.java	
+dev/asahikawa/asm/mixins/MixinFireworkRocketEntity	dev/asahikawa/asm/mixins/MixinFireworkRocketEntity	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinFireworkRocketEntity.java	
+dev/asahikawa/asm/mixins/MixinFlowableFluid	dev/asahikawa/asm/mixins/MixinFlowableFluid	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinFlowableFluid.java	
+dev/asahikawa/asm/mixins/MixinFluidRenderer	dev/asahikawa/asm/mixins/MixinFluidRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinFluidRenderer.java	
+dev/asahikawa/asm/mixins/MixinGameRenderer	dev/asahikawa/asm/mixins/MixinGameRenderer	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinGameRenderer.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinHandledScreen	dev/asahikawa/asm/mixins/MixinHandledScreen	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinHandledScreen.java	
+dev/asahikawa/asm/mixins/MixinHeldItemRenderer	dev/asahikawa/asm/mixins/MixinHeldItemRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinHeldItemRenderer.java	
+dev/asahikawa/asm/mixins/MixinInGameHud	dev/asahikawa/asm/mixins/MixinInGameHud	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinInGameHud.java	
+dev/asahikawa/asm/mixins/MixinInGameOverlayRenderer	dev/asahikawa/asm/mixins/MixinInGameOverlayRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinInGameOverlayRenderer.java	
+dev/asahikawa/asm/mixins/MixinItemEntityRenderer	dev/asahikawa/asm/mixins/MixinItemEntityRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinItemEntityRenderer.java	
+dev/asahikawa/asm/mixins/MixinItemRenderer	dev/asahikawa/asm/mixins/MixinItemRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinItemRenderer.java	
+dev/asahikawa/asm/mixins/MixinItemRendererGlint	dev/asahikawa/asm/mixins/MixinItemRendererGlint	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinItemRendererGlint.java	
+dev/asahikawa/asm/mixins/MixinKeyboard	dev/asahikawa/asm/mixins/MixinKeyboard	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinKeyboard.java	
+dev/asahikawa/asm/mixins/MixinKeyboardInput	dev/asahikawa/asm/mixins/MixinKeyboardInput	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinKeyboardInput.java	
+dev/asahikawa/asm/mixins/MixinLightingProvider	dev/asahikawa/asm/mixins/MixinLightingProvider	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinLightingProvider.java	
+dev/asahikawa/asm/mixins/MixinLightmapTextureManager	dev/asahikawa/asm/mixins/MixinLightmapTextureManager	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinLightmapTextureManager.java	
+dev/asahikawa/asm/mixins/MixinLivingEntity	dev/asahikawa/asm/mixins/MixinLivingEntity	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinLivingEntity.java	
+dev/asahikawa/asm/mixins/MixinLivingEntityRenderer	dev/asahikawa/asm/mixins/MixinLivingEntityRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinLivingEntityRenderer.java	
+dev/asahikawa/asm/mixins/MixinMain	dev/asahikawa/asm/mixins/MixinMain	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinMain.java	
+dev/asahikawa/asm/mixins/MixinMinecraftClient	dev/asahikawa/asm/mixins/MixinMinecraftClient	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinMinecraftClient.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinMouse	dev/asahikawa/asm/mixins/MixinMouse	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinMouse.java	
+dev/asahikawa/asm/mixins/MixinPacketByteBuf	dev/asahikawa/asm/mixins/MixinPacketByteBuf	preserved	omitted		额外排除的封包或高风险功能
+dev/asahikawa/asm/mixins/MixinPaintingEntityRenderer	dev/asahikawa/asm/mixins/MixinPaintingEntityRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinPaintingEntityRenderer.java	
+dev/asahikawa/asm/mixins/MixinParticle	dev/asahikawa/asm/mixins/MixinParticle	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinParticle.java	
+dev/asahikawa/asm/mixins/MixinParticleManager	dev/asahikawa/asm/mixins/MixinParticleManager	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinParticleManager.java	
+dev/asahikawa/asm/mixins/MixinPlayerEntity	dev/asahikawa/asm/mixins/MixinPlayerEntity	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinPlayerEntity.java	
+dev/asahikawa/asm/mixins/MixinPlayerListHud	dev/asahikawa/asm/mixins/MixinPlayerListHud	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinPlayerListHud.java	
+dev/asahikawa/asm/mixins/MixinPressableWidget	dev/asahikawa/asm/mixins/MixinPressableWidget	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinPressableWidget.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinRenderTickCounter	dev/asahikawa/asm/mixins/MixinRenderTickCounter	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinRenderTickCounter.java	
+dev/asahikawa/asm/mixins/MixinScreen	dev/asahikawa/asm/mixins/MixinScreen	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinScreen.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinShaderEffect	dev/asahikawa/asm/mixins/MixinShaderEffect	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinShaderEffect.java	
+dev/asahikawa/asm/mixins/MixinShulkerBoxBlock	dev/asahikawa/asm/mixins/MixinShulkerBoxBlock	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinShulkerBoxBlock.java	
+dev/asahikawa/asm/mixins/MixinSoundSystem	dev/asahikawa/asm/mixins/MixinSoundSystem	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinSoundSystem.java	
+dev/asahikawa/asm/mixins/MixinSplashOverlay	dev/asahikawa/asm/mixins/MixinSplashOverlay	preserved	edited	src/main/java/dev/asahikawa/asm/mixins/MixinSplashOverlay.java	修复编译、兼容性调整或安全编辑
+dev/asahikawa/asm/mixins/MixinTitleScreen	dev/asahikawa/asm/mixins/MixinTitleScreen	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinTitleScreen.java	
+dev/asahikawa/asm/mixins/MixinToastManager	dev/asahikawa/asm/mixins/MixinToastManager	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinToastManager.java	
+dev/asahikawa/asm/mixins/MixinTotemParticle	dev/asahikawa/asm/mixins/MixinTotemParticle	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinTotemParticle.java	
+dev/asahikawa/asm/mixins/MixinTridentEntityRendererGlint	dev/asahikawa/asm/mixins/MixinTridentEntityRendererGlint	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinTridentEntityRendererGlint.java	
+dev/asahikawa/asm/mixins/MixinWorld	dev/asahikawa/asm/mixins/MixinWorld	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinWorld.java	
+dev/asahikawa/asm/mixins/MixinWorldRenderer	dev/asahikawa/asm/mixins/MixinWorldRenderer	preserved	included	src/main/java/dev/asahikawa/asm/mixins/MixinWorldRenderer.java	
+dev/asahikawa/asm/mixins/sodium/SodiumBlockOcclusionCacheMixin	dev/asahikawa/asm/mixins/sodium/SodiumBlockOcclusionCacheMixin	preserved	included	src/main/java/dev/asahikawa/asm/mixins/sodium/SodiumBlockOcclusionCacheMixin.java	
+dev/asahikawa/asm/mixins/sodium/SodiumBlockRendererMixin	dev/asahikawa/asm/mixins/sodium/SodiumBlockRendererMixin	preserved	included	src/main/java/dev/asahikawa/asm/mixins/sodium/SodiumBlockRendererMixin.java	
+dev/asahikawa/asm/mixins/sodium/SodiumFluidRendererImplMixin	dev/asahikawa/asm/mixins/sodium/SodiumFluidRendererImplMixin	preserved	included	src/main/java/dev/asahikawa/asm/mixins/sodium/SodiumFluidRendererImplMixin.java	

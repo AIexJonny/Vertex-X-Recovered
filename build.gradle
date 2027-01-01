@@ -1,0 +1,75 @@
+plugins { id 'fabric-loom' version '1.9.2' }
+
+version = '0.0.1-review.1'
+group = 'dev.asahikawa'
+base { archivesName = 'vertex-x-recovered' }
+repositories { mavenCentral() }
+
+loom {
+    accessWidenerPath = file('src/main/resources/frog.accesswidener')
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.9'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.102.1+1.21.1'
+}
+// The external API sources are compiled separately and never added to the JAR.
+def compileApi = tasks.register('compileApi', JavaCompile) {
+    source = fileTree('src/compileApi/java') { include '**/*.java' }
+    classpath = configurations.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('api-signatures')
+}
+sourceSets.main.compileClasspath += files(compileApi.flatMap { it.destinationDirectory })
+tasks.named('compileJava') { dependsOn compileApi }
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    options.compilerArgs += ['-proc:none','-Xmaxerrs','2000']
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+tasks.register('verifyRecovery') {
+    group = 'verification'
+    description = 'Verify the recovery inventory, fail-closed guards and package boundaries.'
+    dependsOn classes
+    doLast {
+        def rows = file('docs/classes.tsv').readLines('UTF-8').drop(1).collect { it.split('\t', -1) }
+        if (rows.size() != 772 || rows.collect { it[0] }.toSet().size() != 772) {
+            throw new GradleException('Class inventory is incomplete')
+        }
+        def included = rows.findAll { it[4] }.collect { file(it[4]) }.toSet()
+        def actual = fileTree('src/main/java').matching { include '**/*.java' }.files
+        if (included != actual) throw new GradleException("Inventory drift: ${(included - actual) + (actual - included)}")
+        def guards = rows.findAll { it[3] == 'fail-closed' }
+        if (guards.size() != 4) throw new GradleException('Missing verification declarations')
+        guards.each {
+            def source = file(it[4]).getText('UTF-8')
+            if (source.contains('return ') || !source.contains('throw new IllegalStateException')) {
+                throw new GradleException("Unexpected verification implementation: ${it[4]}")
+            }
+        }
+        def blocked = ['getAccessToken','method_1674','setSession','LoginPhone','ToDesk','ffi_call','ofUnlimitedBytes',
+                '/api/auth/', '/api/chat/', 'java/net/URL','java/net/Socket','java/net/http/','java/lang/ProcessBuilder',
+                'ClientSendMessageEvents','vertex-command-log','vertex-access-token','LoginC2SPacket','RegisterC2SPacket']
+        def classes = fileTree('build/classes/java/main').matching { include '**/*.class' }.files
+        classes.each { f ->
+            def constants = new String(f.bytes, 'ISO-8859-1')
+            def hit = blocked.find { constants.contains(it) }
+            if (hit) throw new GradleException("Review needed: ${f.name} / ${hit}")
+        }
+        if (fileTree('src/main/resources').matching {
+            include '**/*.jar','**/*.class','**/*.dll','**/*.exe','**/pack.bin','**/friends.txt','**/options.txt','fabric.mod.json'
+        }.files) throw new GradleException('Unexpected binary or launch metadata')
+        println "Verified ${rows.size()} original entries, ${actual.size()} source files and ${classes.size()} compiled classes."
+    }
+}
+tasks.named('check') { dependsOn 'verifyRecovery' }

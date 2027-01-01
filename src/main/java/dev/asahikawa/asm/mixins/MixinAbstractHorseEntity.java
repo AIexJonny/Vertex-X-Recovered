@@ -1,0 +1,25 @@
+package dev.asahikawa.asm.mixins;
+
+import dev.asahikawa.recovered.module.EntityControlModule;
+import net.minecraft.entity.EntityType;
+import net.minecraft.entity.passive.AbstractHorseEntity;
+import net.minecraft.entity.passive.AnimalEntity;
+import net.minecraft.world.World;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+@Mixin(AbstractHorseEntity.class)
+public abstract class MixinAbstractHorseEntity extends AnimalEntity {
+   protected MixinAbstractHorseEntity(EntityType<? extends AnimalEntity> var1, World var2) {
+      super(var1, var2);
+   }
+
+   @Inject(method = "isSaddled", at = @At("HEAD"), cancellable = true)
+   public void onIsSaddled(CallbackInfoReturnable<Boolean> var1) {
+      if (EntityControlModule.INSTANCE.isEnabled()) {
+         var1.setReturnValue(true);
+      }
+   }
+}

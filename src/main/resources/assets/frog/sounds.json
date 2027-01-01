@@ -1,0 +1,23 @@
+{
+  "kill_03": {
+    "sounds": ["frog:kill_03"]
+  },
+  "pop_01": {
+    "sounds": ["frog:pop_01"]
+  },
+  "mio": {
+    "sounds": [
+      "frog:mio"
+    ]
+  },
+  "mio2": {
+    "sounds": [
+      "frog:mio2"
+    ]
+  },
+  "mio3": {
+    "sounds": [
+      "frog:mio3"
+    ]
+  }
+}

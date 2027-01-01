@@ -1,0 +1,28 @@
+{
+  "vertex": "sobel",
+  "fragment": "hachimi_outline",
+  "attributes": ["Position"],
+  "samplers": [{"name":"DiffuseSampler"}, {"name":"imageTexture"}],
+  "uniforms": [
+    {"name":"ProjMat","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+    {"name":"InSize","type":"float","count":2,"values":[1,1]},
+    {"name":"OutSize","type":"float","count":2,"values":[1,1]},
+    {"name":"extent","type":"int","count":1,"values":[6]},
+    {"name":"radius","type":"float","count":1,"values":[1]},
+    {"name":"glow","type":"float","count":1,"values":[1]},
+    {"name":"mode","type":"int","count":1,"values":[0]},
+    {"name":"time","type":"float","count":1,"values":[0]},
+    {"name":"rainbowTime","type":"float","count":2,"values":[0,0]},
+    {"name":"strength","type":"float","count":2,"values":[1,1]},
+    {"name":"factor","type":"float","count":1,"values":[0.5]},
+    {"name":"quality","type":"int","count":1,"values":[1]},
+    {"name":"pattern","type":"int","count":1,"values":[0]},
+    {"name":"spacing","type":"float","count":1,"values":[5]},
+    {"name":"patternAlpha","type":"float","count":1,"values":[1]},
+    {"name":"color","type":"float","count":4,"values":[0.74,0.6,1,0.47]},
+    {"name":"color2","type":"float","count":4,"values":[0.31,0.81,0.91,0.45]},
+    {"name":"outlineColor","type":"float","count":4,"values":[0.74,0.6,1,1]},
+    {"name":"outlineColor2","type":"float","count":4,"values":[0.55,0.92,1,1]},
+    {"name":"useImage","type":"int","count":1,"values":[0]}
+  ]
+}
